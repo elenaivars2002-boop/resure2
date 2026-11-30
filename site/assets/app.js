@@ -48,7 +48,8 @@
     const frag = document.createDocumentFragment();
     (parts || []).forEach((p) => {
       if (p.ref && refById[p.ref]) {
-        frag.append(h("button", { class: "cite", type: "button", title: refById[p.ref].full, onclick: (e) => { e.stopPropagation(); openRef(p.ref); } }, p.t));
+        frag.append(h("a", { class: "cite", href: "#ref-" + p.ref, role: "button", title: refById[p.ref].full,
+          onclick: (e) => { e.preventDefault(); e.stopPropagation(); openRef(p.ref); } }, p.t));
       } else frag.append(p.t);
     });
     return frag;
@@ -159,17 +160,17 @@
       lines.forEach((ln, i) => t.append(s("tspan", { x: x(v), dy: i ? 22 : 0 }, ln)));
       svg.append(t);
     });
-    svg.append(s("text", { class: "axis-label", transform: `translate(${L - 40},${(TOP + BOT) / 2}) rotate(-90)`, "text-anchor": "middle", "font-size": 17 }, "Economy complexity"));
-    svg.append(s("text", { class: "axis-label", x: (L + R) / 2, y: H - 6, "text-anchor": "middle", "font-size": 13, fill: "#6b7684" }, "Spatial scale"));
+    svg.append(s("text", { class: "axis-label", transform: `translate(${L - 40},${(TOP + BOT) / 2}) rotate(-90)`, "text-anchor": "middle", "font-size": 19 }, "Economy complexity"));
+    svg.append(s("text", { class: "axis-label", x: (L + R) / 2, y: H - 6, "text-anchor": "middle", "font-size": 15, fill: "#66757a", "font-style": "italic" }, "Spatial scale"));
 
     D.scope.forEach((d) => {
       const x0 = x(d.x0), x1 = x(d.x1), yc = y(d.y), bh = 32;
       const g = s("g", { class: "scope-bar", tabindex: "0", role: "button", "data-id": d.id, "aria-label": `${d.label}: show explanation` });
       g.append(s("title", {}, `${d.label}: click for an explanation`));
-      g.append(s("rect", { class: "bar", x: x0, y: yc - bh / 2, width: x1 - x0, height: bh, rx: bh / 2 }));
-      g.append(s("text", { x: (x0 + x1) / 2 - 8, y: yc + 5, "text-anchor": "middle" }, d.label));
-      g.append(s("circle", { cx: x1 - 12, cy: yc - 4, r: 11 }));
-      g.append(s("text", { class: "i", x: x1 - 12, y: yc, "text-anchor": "middle" }, "i"));
+      g.append(s("rect", { class: "bar", x: x0, y: yc - bh / 2, width: x1 - x0, height: bh }));
+      g.append(s("text", { x: (x0 + x1) / 2 - 11, y: yc + 6, "text-anchor": "middle" }, d.label));
+      g.append(s("rect", { class: "mark", x: x1 - 22, y: yc - bh / 2, width: 22, height: bh }));
+      g.append(s("text", { class: "i", x: x1 - 11, y: yc + 5, "text-anchor": "middle" }, "i"));
       const open = () => openMethod(d.id);
       g.addEventListener("click", open);
       g.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } });
@@ -185,7 +186,7 @@
     nodes.forEach((n) => { if (n.parent && kids[n.parent]) kids[n.parent].push(n); });
     const root = nodes.find((n) => !n.parent);
     if (!root) return;
-    const COL = 186, BW = 150, BH = 66, ROW = 78, PAD = 8;
+    const COL = 198, BW = 154, BH = 70, ROW = 80, PAD = 8;
     let leaf = 0;
     (function place(n, depth) {
       n.depth = depth;
@@ -203,7 +204,7 @@
       const p = byId[n.parent];
       const px = p.depth * COL + BW, py = p.yc, cx = n.depth * COL, cy = n.yc, mx = px + (cx - px) / 2;
       svg.append(s("path", { class: "edge", d: `M${px},${py} H${mx} V${cy} H${cx}` }));
-      if (n.answer) svg.append(s("text", { class: "ans " + n.answer.toLowerCase(), x: cx - 5, y: cy - 7, "text-anchor": "end" }, n.answer));
+      if (n.answer) svg.append(s("text", { class: "ans " + n.answer.toLowerCase(), x: cx - 4, y: cy - 6, "text-anchor": "end" }, n.answer));
     });
     box.append(svg);
     nodes.forEach((n) => {
