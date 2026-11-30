@@ -2,6 +2,7 @@
 
 A small website for stakeholders of the ReSURE2 PhD project. It shows:
 
+- a **plain-language explanation of the methods**: a family tree of all methods and a step-by-step comparison that follows one example (a flooded port factory) and says what each method adds
 - the **methods chart** (spatial scale × economy complexity). Click a method for a short explanation.
 - the **method finder**: tick-box questions (scale, hazard, data, effort, economic effects, communication) that rank the methods live, with reasons, and copy the answers as Markdown
 - the **yes/no guide** for choosing a method, with result boxes coloured by hazard fit
@@ -39,6 +40,8 @@ site/                    ← the website (index.html, assets/)
 | Move a bar in the methods chart | `data/site_content.xlsx` | sheet **Scope chart** (scale 1 = asset, 2 = city, 3 = regional, 4 = global) |
 | Change a rating in the hazard matrix | `data/site_content.xlsx` | sheet **Hazard matrix** |
 | Change the yes/no guide | `data/site_content.xlsx` | sheet **Decision tree** (each row names its parent node and the answer yes/no) |
+| Change the method family tree | `data/site_content.xlsx` | sheet **Method families** |
+| Change the step-by-step comparison | `data/site_content.xlsx` | sheets **Method ladder** and **Method side tracks** (the example text is `ladder_example` in **Text**) |
 | Change a finder question, option or score | `data/site_content.xlsx` | sheet **Method finder** (one row per option; scores per method from −3 = rules it out to 2 = strong fit) |
 | Change which data a method needs | `data/site_content.xlsx` | sheet **Finder data** (x = needed) |
 | Change titles, captions or intro text | `data/site_content.xlsx` | sheet **Text** |

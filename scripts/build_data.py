@@ -221,6 +221,32 @@ def load_content(wb, linkify):
     return text, methods, scope, matrix, tree, finder
 
 
+def load_explainer(wb, linkify):
+    """Method family tree, the step-by-step ladder and the side tracks."""
+    out = {"families": [], "ladder": [], "side": []}
+    if "Method families" in wb.sheetnames:
+        for r in rows(wb["Method families"])[1:]:
+            if not r or not r[0] or (len(r) < 3):
+                continue
+            r = r + [""] * 7
+            if not r[2]:
+                continue
+            out["families"].append({"id": r[0], "parent": r[1], "label": r[2], "desc": r[3],
+                                    "best": r[4], "colour": r[5] or "grey", "method": r[6]})
+    if "Method ladder" in wb.sheetnames:
+        for r in rows(wb["Method ladder"])[1:]:
+            if len(r) >= 4 and num(r[0]) is not None:
+                r = r + [""] * 6
+                out["ladder"].append({"step": int(num(r[0])), "name": r[1], "method": r[2], "adds": r[3],
+                                      "diff": r[4], "example": r[5]})
+    if "Method side tracks" in wb.sheetnames:
+        for r in rows(wb["Method side tracks"])[1:]:
+            if len(r) >= 3 and r[0] and r[2]:
+                r = r + [""] * 5
+                out["side"].append({"name": r[0], "method": r[1], "adds": r[2], "diff": r[3], "example": r[4]})
+    return out
+
+
 def load_finder(wb):
     """Questions + per-method scores (sheet 'Method finder') and data needs (sheet 'Finder data')."""
     if "Method finder" not in wb.sheetnames:
@@ -270,6 +296,7 @@ def main():
         "matrix": matrix,
         "tree": tree,
         "finder": finder,
+        "explainer": load_explainer(ct, linkify),
         "evidenceMap": load_evidence_map(ev, linkify),
         "strengths": load_strengths(ev, linkify),
         "references": refs,

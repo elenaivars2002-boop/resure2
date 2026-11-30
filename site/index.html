@@ -17,6 +17,7 @@
   <nav class="site-nav" aria-label="Sections">
     <div class="wrap">
       <a href="#overview">Overview</a>
+      <a href="#methods">The methods</a>
       <a href="#guide">Choosing a method</a>
       <a href="#finder">Method finder</a>
       <a href="#evidence">Evidence map</a>
@@ -32,16 +33,35 @@
     <div id="tiles" class="tiles"></div>
   </section>
 
-  <section id="guide" class="wrap">
-    <h2><span class="secno">1</span>Choosing a method</h2>
+  <section id="methods" class="wrap">
+    <h2><span class="secno">1</span><span id="methods-title"></span></h2>
+    <p id="methods-intro" class="intro"></p>
 
     <figure class="card">
-      <figcaption><h3><span class="figno">Figure 1.</span><span id="scope-title"></span></h3><p id="scope-caption" class="caption"></p></figcaption>
+      <figcaption><h3><span class="figno">Figure 1.</span><span id="families-title"></span></h3><p id="families-caption" class="caption"></p></figcaption>
+      <p class="scroll-hint caption">Scroll sideways to see the whole figure.</p>
+      <div class="scroll-x"><div id="families" class="families"></div></div>
+    </figure>
+
+    <figure class="card">
+      <figcaption><h3><span class="figno">Figure 2.</span><span id="ladder-title"></span></h3><p id="ladder-caption" class="caption"></p></figcaption>
+      <p id="ladder-example" class="ladder-example"></p>
+      <ol id="ladder" class="ladder"></ol>
+      <h4 id="side-title" class="side-title"></h4>
+      <div id="side" class="side"></div>
+    </figure>
+  </section>
+
+  <section id="guide" class="wrap">
+    <h2><span class="secno">2</span>Choosing a method</h2>
+
+    <figure class="card">
+      <figcaption><h3><span class="figno">Figure 3.</span><span id="scope-title"></span></h3><p id="scope-caption" class="caption"></p></figcaption>
       <div id="scope-chart" class="chart-scope"></div>
     </figure>
 
     <figure class="card wide">
-      <figcaption><h3><span class="figno">Figure 2.</span><span id="tree-title"></span></h3><p id="tree-caption" class="caption"></p></figcaption>
+      <figcaption><h3><span class="figno">Figure 4.</span><span id="tree-title"></span></h3><p id="tree-caption" class="caption"></p></figcaption>
       <p class="scroll-hint caption">Scroll sideways to see the whole guide.</p>
       <div class="scroll-x"><div id="tree" class="tree"></div></div>
       <div id="tree-legend" class="legend"></div>
@@ -55,7 +75,7 @@
   </section>
 
   <section id="finder" class="wrap">
-    <h2><span class="secno">2</span>Method finder</h2>
+    <h2><span class="secno">3</span>Method finder</h2>
     <p class="section-lede">Answer the questions that matter for your case study; the ranking updates as you tick. Skip any question or mark it “Not relevant”. This is decision support based on the draft judgments above, not a final answer.</p>
     <div class="finder">
       <form id="finder-form" class="finder-q" onsubmit="return false"></form>
@@ -74,7 +94,7 @@
   </section>
 
   <section id="evidence" class="wrap">
-    <h2><span class="secno">3</span>Evidence map</h2>
+    <h2><span class="secno">4</span>Evidence map</h2>
     <p class="section-lede">Which studies in my library use each method, and at which spatial scale. Click a study to see the reference and a link to its abstract.</p>
     <figure class="card">
       <figcaption><h3><span class="figno">Table 2.</span>Number of papers per method and scale</h3><p id="counts-note" class="caption"></p></figcaption>
@@ -87,7 +107,7 @@
   </section>
 
   <section id="strengths" class="wrap">
-    <h2><span class="secno">4</span>Strengths and weaknesses</h2>
+    <h2><span class="secno">5</span>Strengths and weaknesses</h2>
     <p class="section-lede">How well each method covers what matters for indirect losses. The source for each rating is shown under it; “my judgment” marks ratings without a source in the library yet.</p>
     <div id="rating-legend" class="legend"></div>
     <figure class="card">
@@ -97,7 +117,7 @@
   </section>
 
   <section id="references" class="wrap">
-    <h2><span class="secno">5</span>References</h2>
+    <h2><span class="secno">6</span>References</h2>
     <div class="ref-tools">
       <input id="ref-search" type="search" placeholder="Search author, hazard, model…" aria-label="Search references">
       <select id="ref-family" aria-label="Filter by method family"><option value="">All method families</option></select>

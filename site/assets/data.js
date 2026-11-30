@@ -10,7 +10,15 @@ window.SITE_DATA = {
   "tree_caption": "Start from the priority of the assessment and follow the yes/no answers. Result box colour shows which hazards the method suits. Click a result for an explanation.",
   "matrix_title": "Method by hazard (draft: my judgment, to be checked in the review)",
   "matrix_caption": "CGE and the supply-side model reach slow hazards through a productivity or input-supply shock. Heat and drought are less documented in my library than floods.",
-  "footer": "ReSURE2 PhD project · Institute of Environmental Sciences (CML), Leiden University"
+  "footer": "ReSURE2 PhD project · Institute of Environmental Sciences (CML), Leiden University",
+  "methods_title": "What are indirect losses, and how can we estimate them?",
+  "methods_intro": "When a flood, storm, heatwave or drought hits a city, it first causes direct damage: flooded buildings, broken machines, lost stock. Indirect losses come after and further away: a closed factory stops buying from its suppliers, its customers run short, workers lose income, prices rise, and the effects can travel to other regions and countries. Indirect losses are harder to measure, because they depend on how the economy is linked together. The methods below are different ways of tracing those links, from a simple rule of thumb to detailed models of the whole economy.",
+  "families_title": "Methods for estimating indirect losses: what each one does",
+  "families_caption": "Draft for stakeholder discussion. A more complex method is not automatically better: the right choice depends on the question, the data and the scale. Click a method for more detail.",
+  "ladder_title": "How the methods differ: one example, step by step",
+  "ladder_example": "Example: a river flood closes a food factory next to the port for two weeks. The direct damage is €10 million.",
+  "ladder_caption": "Each step keeps everything from the step before and adds one new idea. Three further approaches do not fit on the ladder; they add something different.",
+  "side_title": "Three approaches that add something different"
  },
  "methods": [
   {
@@ -1165,6 +1173,270 @@ window.SITE_DATA = {
     "needed": [
      "abm"
     ]
+   }
+  ]
+ },
+ "explainer": {
+  "families": [
+   {
+    "id": "root",
+    "parent": "",
+    "label": "Ways to estimate indirect losses",
+    "desc": "Losses beyond the hit area or time",
+    "best": "",
+    "colour": "dark",
+    "method": ""
+   },
+   {
+    "id": "rules",
+    "parent": "root",
+    "label": "Rules of thumb",
+    "desc": "No economic model",
+    "best": "",
+    "colour": "grey",
+    "method": ""
+   },
+   {
+    "id": "simple",
+    "parent": "rules",
+    "label": "Simple ratios",
+    "desc": "Adds a fixed percentage to the direct damage.",
+    "best": "a quick first estimate",
+    "colour": "grey",
+    "method": "simple"
+   },
+   {
+    "id": "io",
+    "parent": "root",
+    "label": "Sector-table models",
+    "desc": "Follow who buys from whom (input-output family)",
+    "best": "",
+    "colour": "teal",
+    "method": ""
+   },
+   {
+    "id": "static",
+    "parent": "io",
+    "label": "Static",
+    "desc": "One snapshot, fixed recipes",
+    "best": "",
+    "colour": "teal",
+    "method": ""
+   },
+   {
+    "id": "leontief",
+    "parent": "static",
+    "label": "Demand-driven (Leontief)",
+    "desc": "Customers buy less, so their suppliers lose too.",
+    "best": "first screening of spillovers",
+    "colour": "teal",
+    "method": "static"
+   },
+   {
+    "id": "ghosh",
+    "parent": "static",
+    "label": "Supply-driven (Ghosh)",
+    "desc": "A supplier stops, so the buyers downstream lose.",
+    "best": "shortages, e.g. water or a closed port",
+    "colour": "teal",
+    "method": "ghosh"
+   },
+   {
+    "id": "price",
+    "parent": "static",
+    "label": "Price version",
+    "desc": "Costs rise, so prices rise along the chain.",
+    "best": "how prices change",
+    "colour": "teal",
+    "method": "price"
+   },
+   {
+    "id": "mrio",
+    "parent": "static",
+    "label": "Multi-regional (MRIO)",
+    "desc": "The same models, split by region and country.",
+    "best": "losses that cross borders",
+    "colour": "teal",
+    "method": "static"
+   },
+   {
+    "id": "dynamic",
+    "parent": "io",
+    "label": "Dynamic",
+    "desc": "Adds time and limits",
+    "best": "",
+    "colour": "teal",
+    "method": ""
+   },
+   {
+    "id": "ario",
+    "parent": "dynamic",
+    "label": "ARIO",
+    "desc": "Adds stocks, spare capacity and rebuilding: shows recovery over time.",
+    "best": "events followed by rebuilding",
+    "colour": "teal",
+    "method": "ario"
+   },
+   {
+    "id": "mria",
+    "parent": "dynamic",
+    "label": "Hybrid regional model (MRIA)",
+    "desc": "Regions and sectors reallocate to make the best of what is left.",
+    "best": "ports and trade between regions",
+    "colour": "teal",
+    "method": "mria"
+   },
+   {
+    "id": "whole",
+    "parent": "root",
+    "label": "Whole-economy models",
+    "desc": "Everything adjusts together",
+    "best": "",
+    "colour": "blue",
+    "method": ""
+   },
+   {
+    "id": "cge",
+    "parent": "whole",
+    "label": "General equilibrium (CGE)",
+    "desc": "Prices and wages adjust and buyers switch supplier: economy-wide effect.",
+    "best": "long-lasting, economy-wide effects",
+    "colour": "blue",
+    "method": "cge"
+   },
+   {
+    "id": "linked",
+    "parent": "root",
+    "label": "Linked and network models",
+    "desc": "Follow real links",
+    "best": "",
+    "colour": "coral",
+    "method": ""
+   },
+   {
+    "id": "ff",
+    "parent": "linked",
+    "label": "Flood footprint",
+    "desc": "A flood model gives the damage; an economic model then spreads it.",
+    "best": "local floods with detailed maps",
+    "colour": "coral",
+    "method": "ff"
+   },
+   {
+    "id": "abm",
+    "parent": "linked",
+    "label": "Network and agent-based",
+    "desc": "Follow real links between assets and firms to show cascades.",
+    "best": "power, roads and port cascades",
+    "colour": "coral",
+    "method": "abm"
+   },
+   {
+    "id": "events",
+    "parent": "root",
+    "label": "Learning from real events",
+    "desc": "Look back, not forward",
+    "best": "",
+    "colour": "sand",
+    "method": ""
+   },
+   {
+    "id": "emp",
+    "parent": "events",
+    "label": "Surveys and statistics",
+    "desc": "Study firms and data after real disasters, to test the models.",
+    "best": "checking and calibrating the others",
+    "colour": "sand",
+    "method": ""
+   }
+  ],
+  "ladder": [
+   {
+    "step": 1,
+    "name": "Simple ratios",
+    "method": "simple",
+    "adds": "A fixed percentage",
+    "diff": "Nothing yet: the starting point.",
+    "example": "Indirect loss = a set share of the €10 million damage, e.g. 30 %. No model of the economy."
+   },
+   {
+    "step": 2,
+    "name": "Demand-driven IO (Leontief)",
+    "method": "static",
+    "adds": "Links between sectors",
+    "diff": "Instead of a guess, it follows who buys from whom.",
+    "example": "The closed factory stops buying packaging, transport and energy, so those suppliers lose sales too."
+   },
+   {
+    "step": 3,
+    "name": "Supply-driven IO (Ghosh)",
+    "method": "ghosh",
+    "adds": "The other direction: shortages",
+    "diff": "Looks downstream (buyers) instead of upstream (suppliers).",
+    "example": "Shops and restaurants that depend on the factory's products cannot get them, so they lose output."
+   },
+   {
+    "step": 4,
+    "name": "Price version",
+    "method": "price",
+    "adds": "Prices instead of quantities",
+    "diff": "Asks how much things cost, not how much is produced.",
+    "example": "The product becomes scarcer and dearer; the higher cost is passed on to every business that uses it."
+   },
+   {
+    "step": 5,
+    "name": "Multi-regional IO (MRIO)",
+    "method": "static",
+    "adds": "Regions and countries",
+    "diff": "The same logic, but the economy is split by place.",
+    "example": "Suppliers in other provinces and countries also lose; the model shows where the losses land."
+   },
+   {
+    "step": 6,
+    "name": "ARIO / dynamic IO",
+    "method": "ario",
+    "adds": "Time, stocks and capacity limits",
+    "diff": "Shows the losses day by day while the economy recovers.",
+    "example": "The factory reopens step by step, competitors produce extra, stocks run down; total losses depend on how fast rebuilding goes."
+   },
+   {
+    "step": 7,
+    "name": "Hybrid regional model (MRIA)",
+    "method": "mria",
+    "adds": "Reallocation between regions",
+    "diff": "Lets production and trade move elsewhere, within capacity.",
+    "example": "Cargo and production shift to other ports and regions as far as they have spare capacity."
+   },
+   {
+    "step": 8,
+    "name": "General equilibrium (CGE)",
+    "method": "cge",
+    "adds": "Markets that adjust everywhere",
+    "diff": "Prices and wages react, and buyers switch suppliers across the whole economy.",
+    "example": "Buyers switch to imports or other producers, wages and prices shift; the long-run national effect is often smaller than in steps 2-7."
+   }
+  ],
+  "side": [
+   {
+    "name": "Flood footprint",
+    "method": "ff",
+    "adds": "A detailed hazard map",
+    "diff": "Not a new economic idea: it plugs real flood maps into an economic model (often ARIO).",
+    "example": "Flood maps show which buildings and sectors on the port are under water, and for how long."
+   },
+   {
+    "name": "Network and agent-based",
+    "method": "abm",
+    "adds": "Real, named links",
+    "diff": "Follows actual firms, roads and power lines instead of sector averages.",
+    "example": "The power substation next to the factory fails, so firms connected to it stop too."
+   },
+   {
+    "name": "Surveys and statistics",
+    "method": "",
+    "adds": "Evidence from past events",
+    "diff": "Looks back at real disasters instead of simulating a future one.",
+    "example": "Firm surveys after past port floods show how long closures really lasted, to check the models."
    }
   ]
  },

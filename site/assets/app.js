@@ -40,7 +40,9 @@
   const setText = (id, key) => { const el = document.getElementById(id); if (el) el.textContent = T[key] || ""; };
   [["site-title", "site_title"], ["site-subtitle", "site_subtitle"], ["status-note", "status_note"], ["intro", "intro"],
    ["scope-title", "scope_title"], ["scope-caption", "scope_caption"], ["tree-title", "tree_title"], ["tree-caption", "tree_caption"],
-   ["matrix-title", "matrix_title"], ["matrix-caption", "matrix_caption"], ["footer", "footer"]].forEach(([i, k]) => setText(i, k));
+   ["matrix-title", "matrix_title"], ["matrix-caption", "matrix_caption"], ["footer", "footer"],
+   ["methods-title", "methods_title"], ["methods-intro", "methods_intro"], ["families-title", "families_title"], ["families-caption", "families_caption"],
+   ["ladder-title", "ladder_title"], ["ladder-caption", "ladder_caption"], ["ladder-example", "ladder_example"], ["side-title", "side_title"]].forEach(([i, k]) => setText(i, k));
   if (T.site_title) document.title = T.site_title;
 
   /* ---------- rich text with citation buttons ---------- */
@@ -140,6 +142,80 @@
       [D.matrix.hazards.length, "hazards compared"],
     ];
     $("#tiles").append(...items.map(([n, l]) => h("div", { class: "tile" }, h("div", { class: "num" }, String(n)), h("div", { class: "lbl" }, l))));
+  })();
+
+
+  /* ---------- methods explained: family tree ---------- */
+  function fitToWidth(box, width, height) {
+    const outer = box.parentElement;
+    function fit() {
+      const k = Math.max(0.8, Math.min(1, outer.clientWidth / width));
+      box.style.transform = `scale(${k})`; box.style.transformOrigin = "0 0";
+      box.style.marginBottom = `${(k - 1) * height}px`;
+      box.style.marginRight = `${(k - 1) * width}px`;
+    }
+    fit(); window.addEventListener("resize", fit);
+  }
+  (function families() {
+    const E = D.explainer, box = $("#families");
+    if (!E || !E.families.length || !box) { const sec = $("#methods .card"); if (sec && !(E && E.families.length)) sec.remove(); return; }
+    const nodes = E.families, kids = {};
+    nodes.forEach((n) => (kids[n.id] = []));
+    nodes.forEach((n) => { if (n.parent && kids[n.parent]) kids[n.parent].push(n); });
+    const root = nodes.find((n) => !n.parent);
+    const COLX = [0, 236, 494], COLW = [196, 218, 196], LEAFX = 740, LEAFW = 390, LH = 98, GAP = 10, GROUP = 14, NH = 66;
+    let y = 4;
+    (function place(n, depth, fam) {
+      n.depth = depth; n.fam = depth === 1 ? n : fam;
+      const ch = kids[n.id];
+      if (!ch.length) { n.x = LEAFX; n.w = LEAFW; n.h = LH; n.yc = y + LH / 2; y += LH + GAP; return; }
+      ch.forEach((c) => place(c, depth + 1, depth === 0 ? null : n.fam));
+      if (depth === 1) y += GROUP;
+      n.x = COLX[Math.min(depth, 2)]; n.w = COLW[Math.min(depth, 2)]; n.h = depth === 0 ? 104 : NH;
+      n.yc = (ch[0].yc + ch[ch.length - 1].yc) / 2;
+    })(root, 0, null);
+    const width = LEAFX + LEAFW + 4, height = y - GROUP;
+    box.style.width = width + "px"; box.style.height = height + "px";
+    const svg = s("svg", { width, height, "aria-hidden": "true" });
+    nodes.forEach((n) => {
+      if (!n.parent) return;
+      const p = nodes.find((q) => q.id === n.parent);
+      const px = p.x + p.w, mx = px + 22;
+      svg.append(s("path", { class: "edge c-" + (p.parent ? n.colour || "grey" : "grey"), d: `M${px},${p.yc} H${mx} V${n.yc} H${n.x}` }));
+    });
+    box.append(svg);
+    nodes.forEach((n) => {
+      const style = `left:${n.x}px;top:${n.yc - n.h / 2}px;width:${n.w}px;height:${n.h}px`;
+      const leaf = !kids[n.id].length;
+      if (leaf) {
+        const inner = [h("strong", {}, n.label), h("span", { class: "d" }, n.desc), n.best ? h("em", { class: "b" }, "Best for: " + n.best) : null];
+        box.append(n.method && methodById[n.method]
+          ? h("button", { class: `fnode leaf c-${n.colour} mbtn`, style, type: "button", title: "Click for more detail", onclick: () => openMethod(n.method) }, inner)
+          : h("div", { class: `fnode leaf c-${n.colour}`, style }, inner));
+      } else {
+        box.append(h("div", { class: `fnode ${n.depth === 0 ? "root" : "group"} c-${n.colour}`, style },
+          h("strong", {}, n.label), n.desc ? h("span", { class: "d" }, n.desc) : null));
+      }
+    });
+    fitToWidth(box, width, height);
+  })();
+
+  /* ---------- methods explained: ladder ---------- */
+  (function ladder() {
+    const E = D.explainer, ol = $("#ladder");
+    if (!E || !ol) return;
+    const nameBtn = (name, id) => (id && methodById[id] ? h("button", { class: "linkish mbtn", type: "button", onclick: () => openMethod(id) }, name) : h("span", {}, name));
+    E.ladder.forEach((st) => ol.append(h("li", {},
+      h("span", { class: "step" }, String(st.step)),
+      h("div", { class: "lm" }, h("div", { class: "name" }, nameBtn(st.name, st.method)), h("div", { class: "adds" }, st.step === 1 ? "Starts with: " : "Adds: ", h("strong", {}, st.adds))),
+      h("div", { class: "ld" }, st.diff),
+      h("div", { class: "lx" }, h("span", { class: "tag" }, "In the example"), st.example))));
+    const side = $("#side");
+    E.side.forEach((st) => side.append(h("div", { class: "sidebox" },
+      h("div", { class: "name" }, nameBtn(st.name, st.method)),
+      h("div", { class: "adds" }, "Adds: ", h("strong", {}, st.adds)),
+      h("p", {}, st.diff), h("p", { class: "lx" }, h("span", { class: "tag" }, "In the example"), st.example))));
+    if (!E.side.length) $("#side-title").remove();
   })();
 
   /* ---------- scope chart ---------- */
