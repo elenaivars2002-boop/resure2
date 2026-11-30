@@ -217,7 +217,36 @@ def load_content(wb, linkify):
         r = r + [""] * 7
         tree.append({"id": r[0], "parent": r[1], "answer": r[2], "label": r[3],
                      "kind": r[4], "method": r[5], "fit": r[6]})
-    return text, methods, scope, matrix, tree
+    finder = load_finder(wb)
+    return text, methods, scope, matrix, tree, finder
+
+
+def load_finder(wb):
+    """Questions + per-method scores (sheet 'Method finder') and data needs (sheet 'Finder data')."""
+    if "Method finder" not in wb.sheetnames:
+        return None
+    rs = rows(wb["Method finder"])
+    ids = rs[0][4:]
+    questions = []
+    for r in rs[1:]:
+        if len(r) < 3 or not r[0] or not r[2]:
+            continue
+        r = r + [""] * (4 + len(ids) - len(r))
+        if not questions or questions[-1]["q"] != r[0]:
+            questions.append({"q": r[0], "type": (r[1] or "multi").lower(), "options": []})
+        questions[-1]["options"].append({
+            "label": r[2], "hint": r[3],
+            "scores": {m: (num(v) or 0) for m, v in zip(ids, r[4:4 + len(ids)])},
+        })
+    data = []
+    if "Finder data" in wb.sheetnames:
+        dr = rows(wb["Finder data"])
+        dids = dr[0][4:]
+        for r in dr[1:]:
+            if len(r) < 2 or not r[0] or not any(v.strip().lower() == "x" for v in r[4:]):
+                continue
+            data.append({"label": r[0], "needed": [m for m, v in zip(dids, r[4:]) if v.strip().lower() == "x"]})
+    return {"questions": questions, "data": data}
 
 
 def main():
@@ -232,7 +261,7 @@ def main():
 
     refs = load_references(ev, extra)
     linkify = make_linkifier(refs)
-    text, methods, scope, matrix, tree = load_content(ct, linkify)
+    text, methods, scope, matrix, tree, finder = load_content(ct, linkify)
 
     data = {
         "text": text,
@@ -240,6 +269,7 @@ def main():
         "scope": scope,
         "matrix": matrix,
         "tree": tree,
+        "finder": finder,
         "evidenceMap": load_evidence_map(ev, linkify),
         "strengths": load_strengths(ev, linkify),
         "references": refs,

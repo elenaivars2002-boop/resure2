@@ -694,6 +694,480 @@ window.SITE_DATA = {
    "fit": "all"
   }
  ],
+ "finder": {
+  "questions": [
+   {
+    "q": "Which spatial scale do you need to model?",
+    "type": "multi",
+    "options": [
+     {
+      "label": "Local / single event (asset, property)",
+      "hint": "",
+      "scores": {
+       "simple": 2.0,
+       "static": -1.0,
+       "price": -1.0,
+       "ghosh": -1.0,
+       "ff": 2.0,
+       "ario": -1.0,
+       "mria": -1.0,
+       "cge": -1.0,
+       "abm": -1.0
+      }
+     },
+     {
+      "label": "City or port region",
+      "hint": "",
+      "scores": {
+       "simple": 2.0,
+       "static": 2.0,
+       "price": 1.0,
+       "ghosh": 1.0,
+       "ff": 2.0,
+       "ario": 2.0,
+       "mria": 2.0,
+       "cge": -1.0,
+       "abm": 2.0
+      }
+     },
+     {
+      "label": "Regional / national",
+      "hint": "",
+      "scores": {
+       "simple": 2.0,
+       "static": 2.0,
+       "price": 2.0,
+       "ghosh": 2.0,
+       "ff": -1.0,
+       "ario": 2.0,
+       "mria": 2.0,
+       "cge": 2.0,
+       "abm": 2.0
+      }
+     },
+     {
+      "label": "Global (supply chains, trade)",
+      "hint": "",
+      "scores": {
+       "simple": -1.0,
+       "static": 2.0,
+       "price": 2.0,
+       "ghosh": 1.0,
+       "ff": -1.0,
+       "ario": -1.0,
+       "mria": -1.0,
+       "cge": 1.0,
+       "abm": 2.0
+      }
+     },
+     {
+      "label": "Not relevant",
+      "hint": "",
+      "scores": {
+       "simple": 0,
+       "static": 0,
+       "price": 0,
+       "ghosh": 0,
+       "ff": 0,
+       "ario": 0,
+       "mria": 0,
+       "cge": 0,
+       "abm": 0
+      }
+     }
+    ]
+   },
+   {
+    "q": "Which hazard(s)?",
+    "type": "multi",
+    "options": [
+     {
+      "label": "Flood",
+      "hint": "",
+      "scores": {
+       "simple": 1.0,
+       "static": 1.0,
+       "price": 1.0,
+       "ghosh": 0,
+       "ff": 2.0,
+       "ario": 2.0,
+       "mria": 2.0,
+       "cge": 1.0,
+       "abm": 1.0
+      }
+     },
+     {
+      "label": "Storm / cyclone",
+      "hint": "",
+      "scores": {
+       "simple": 1.0,
+       "static": 1.0,
+       "price": 1.0,
+       "ghosh": 0,
+       "ff": -3.0,
+       "ario": 2.0,
+       "mria": 2.0,
+       "cge": 1.0,
+       "abm": 1.0
+      }
+     },
+     {
+      "label": "Heat",
+      "hint": "",
+      "scores": {
+       "simple": 1.0,
+       "static": 1.0,
+       "price": 0,
+       "ghosh": 2.0,
+       "ff": -3.0,
+       "ario": 0,
+       "mria": 0,
+       "cge": 2.0,
+       "abm": 1.0
+      }
+     },
+     {
+      "label": "Drought",
+      "hint": "",
+      "scores": {
+       "simple": 1.0,
+       "static": 1.0,
+       "price": 1.0,
+       "ghosh": 2.0,
+       "ff": -3.0,
+       "ario": 1.0,
+       "mria": 0,
+       "cge": 2.0,
+       "abm": 1.0
+      }
+     },
+     {
+      "label": "Not relevant",
+      "hint": "",
+      "scores": {
+       "simple": 0,
+       "static": 0,
+       "price": 0,
+       "ghosh": 0,
+       "ff": 0,
+       "ario": 0,
+       "mria": 0,
+       "cge": 0,
+       "abm": 0
+      }
+     }
+    ]
+   },
+   {
+    "q": "How much data effort is acceptable?",
+    "type": "single",
+    "options": [
+     {
+      "label": "Low effort: a few days, public data only",
+      "hint": "",
+      "scores": {
+       "simple": 1.0,
+       "static": 0,
+       "price": 0,
+       "ghosh": 0,
+       "ff": -3.0,
+       "ario": -2.0,
+       "mria": -3.0,
+       "cge": -3.0,
+       "abm": -3.0
+      }
+     },
+     {
+      "label": "Medium effort: weeks, one main dataset to prepare",
+      "hint": "",
+      "scores": {
+       "simple": 0,
+       "static": 0,
+       "price": 0,
+       "ghosh": 0,
+       "ff": -2.0,
+       "ario": -1.0,
+       "mria": -2.0,
+       "cge": -2.0,
+       "abm": -2.0
+      }
+     },
+     {
+      "label": "High effort: months, several datasets or models are fine",
+      "hint": "",
+      "scores": {
+       "simple": 0,
+       "static": 0,
+       "price": 0,
+       "ghosh": 0,
+       "ff": 0,
+       "ario": 0,
+       "mria": 0,
+       "cge": 0,
+       "abm": 0
+      }
+     },
+     {
+      "label": "Not relevant",
+      "hint": "",
+      "scores": {
+       "simple": 0,
+       "static": 0,
+       "price": 0,
+       "ghosh": 0,
+       "ff": 0,
+       "ario": 0,
+       "mria": 0,
+       "cge": 0,
+       "abm": 0
+      }
+     }
+    ]
+   },
+   {
+    "q": "Which economic effects must the model capture?",
+    "type": "multi",
+    "options": [
+     {
+      "label": "Knock-on effects between sectors",
+      "hint": "",
+      "scores": {
+       "simple": -1.0,
+       "static": 2.0,
+       "price": 2.0,
+       "ghosh": 2.0,
+       "ff": 1.0,
+       "ario": 2.0,
+       "mria": 2.0,
+       "cge": 2.0,
+       "abm": 2.0
+      }
+     },
+     {
+      "label": "Spillovers to other regions or countries",
+      "hint": "",
+      "scores": {
+       "simple": -1.0,
+       "static": 2.0,
+       "price": 1.0,
+       "ghosh": 1.0,
+       "ff": 1.0,
+       "ario": 1.0,
+       "mria": 2.0,
+       "cge": 2.0,
+       "abm": 2.0
+      }
+     },
+     {
+      "label": "Recovery path over time",
+      "hint": "",
+      "scores": {
+       "simple": -1.0,
+       "static": -1.0,
+       "price": -1.0,
+       "ghosh": -1.0,
+       "ff": 1.0,
+       "ario": 2.0,
+       "mria": 0,
+       "cge": 1.0,
+       "abm": 2.0
+      }
+     },
+     {
+      "label": "Prices and substitution",
+      "hint": "",
+      "scores": {
+       "simple": -1.0,
+       "static": -1.0,
+       "price": 1.0,
+       "ghosh": -1.0,
+       "ff": 1.0,
+       "ario": 1.0,
+       "mria": 1.0,
+       "cge": 2.0,
+       "abm": 2.0
+      }
+     },
+     {
+      "label": "Capacity limits and bottlenecks",
+      "hint": "",
+      "scores": {
+       "simple": -1.0,
+       "static": -1.0,
+       "price": -1.0,
+       "ghosh": -1.0,
+       "ff": 1.0,
+       "ario": 2.0,
+       "mria": 2.0,
+       "cge": 1.0,
+       "abm": 1.0
+      }
+     },
+     {
+      "label": "Supply shortage (water, closed port)",
+      "hint": "Shortage of an input rather than lost demand",
+      "scores": {
+       "simple": -1.0,
+       "static": 0,
+       "price": 0,
+       "ghosh": 2.0,
+       "ff": -1.0,
+       "ario": 1.0,
+       "mria": 1.0,
+       "cge": 1.0,
+       "abm": 1.0
+      }
+     },
+     {
+      "label": "Spread along physical networks (power, roads, ports)",
+      "hint": "",
+      "scores": {
+       "simple": -1.0,
+       "static": -1.0,
+       "price": -1.0,
+       "ghosh": -1.0,
+       "ff": 0,
+       "ario": 0,
+       "mria": 1.0,
+       "cge": -1.0,
+       "abm": 2.0
+      }
+     },
+     {
+      "label": "Not relevant",
+      "hint": "",
+      "scores": {
+       "simple": 0,
+       "static": 0,
+       "price": 0,
+       "ghosh": 0,
+       "ff": 0,
+       "ario": 0,
+       "mria": 0,
+       "cge": 0,
+       "abm": 0
+      }
+     }
+    ]
+   },
+   {
+    "q": "What do the results need to do?",
+    "type": "multi",
+    "options": [
+     {
+      "label": "Be easy to explain to non-specialists",
+      "hint": "",
+      "scores": {
+       "simple": 2.0,
+       "static": 2.0,
+       "price": 1.0,
+       "ghosh": 1.0,
+       "ff": 1.0,
+       "ario": 1.0,
+       "mria": 0,
+       "cge": 0,
+       "abm": 0
+      }
+     },
+     {
+      "label": "Show detailed spatial results (maps)",
+      "hint": "",
+      "scores": {
+       "simple": 0,
+       "static": 0,
+       "price": 0,
+       "ghosh": 0,
+       "ff": 2.0,
+       "ario": 0,
+       "mria": 0,
+       "cge": 0,
+       "abm": 1.0
+      }
+     },
+     {
+      "label": "Give a quick first estimate",
+      "hint": "",
+      "scores": {
+       "simple": 2.0,
+       "static": 1.0,
+       "price": 1.0,
+       "ghosh": 0,
+       "ff": -2.0,
+       "ario": -1.0,
+       "mria": -2.0,
+       "cge": -2.0,
+       "abm": -2.0
+      }
+     },
+     {
+      "label": "Not relevant",
+      "hint": "",
+      "scores": {
+       "simple": 0,
+       "static": 0,
+       "price": 0,
+       "ghosh": 0,
+       "ff": 0,
+       "ario": 0,
+       "mria": 0,
+       "cge": 0,
+       "abm": 0
+      }
+     }
+    ]
+   }
+  ],
+  "data": [
+   {
+    "label": "Direct damage estimate per sector or asset",
+    "needed": [
+     "simple",
+     "static",
+     "price",
+     "ghosh",
+     "ario",
+     "mria",
+     "cge",
+     "abm"
+    ]
+   },
+   {
+    "label": "An input-output table (regional, national or multi-regional)",
+    "needed": [
+     "static",
+     "price",
+     "ghosh",
+     "ff",
+     "ario",
+     "mria"
+    ]
+   },
+   {
+    "label": "Multi-regional table with trade between regions",
+    "needed": [
+     "mria"
+    ]
+   },
+   {
+    "label": "Flood maps or a hydrodynamic model",
+    "needed": [
+     "ff"
+    ]
+   },
+   {
+    "label": "Social accounting matrix or CGE database (e.g. GTAP) with elasticities",
+    "needed": [
+     "cge"
+    ]
+   },
+   {
+    "label": "Firm-level or infrastructure network data",
+    "needed": [
+     "abm"
+    ]
+   }
+  ]
+ },
  "evidenceMap": {
   "header": [
    "Method family",

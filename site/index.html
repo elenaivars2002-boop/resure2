@@ -18,6 +18,7 @@
     <div class="wrap">
       <a href="#overview">Overview</a>
       <a href="#guide">Choosing a method</a>
+      <a href="#finder">Method finder</a>
       <a href="#evidence">Evidence map</a>
       <a href="#strengths">Strengths &amp; weaknesses</a>
       <a href="#references">References</a>
@@ -53,8 +54,27 @@
     </figure>
   </section>
 
+  <section id="finder" class="wrap">
+    <h2><span class="secno">2</span>Method finder</h2>
+    <p class="section-lede">Answer the questions that matter for your case study; the ranking updates as you tick. Skip any question or mark it “Not relevant”. This is decision support based on the draft judgments above, not a final answer.</p>
+    <div class="finder">
+      <form id="finder-form" class="finder-q" onsubmit="return false"></form>
+      <aside class="finder-r" aria-live="polite">
+        <div class="card finder-card">
+          <h3><span class="figno">Result.</span>Ranking of methods</h3>
+          <div id="finder-result"></div>
+          <div class="finder-actions">
+            <button type="button" id="finder-copy" class="btn-sq">Copy answers as Markdown</button>
+            <button type="button" id="finder-reset" class="btn-sq ghost">Reset</button>
+            <span id="finder-copied" class="muted"></span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
   <section id="evidence" class="wrap">
-    <h2><span class="secno">2</span>Evidence map</h2>
+    <h2><span class="secno">3</span>Evidence map</h2>
     <p class="section-lede">Which studies in my library use each method, and at which spatial scale. Click a study to see the reference and a link to its abstract.</p>
     <figure class="card">
       <figcaption><h3><span class="figno">Table 2.</span>Number of papers per method and scale</h3><p id="counts-note" class="caption"></p></figcaption>
@@ -67,7 +87,7 @@
   </section>
 
   <section id="strengths" class="wrap">
-    <h2><span class="secno">3</span>Strengths and weaknesses</h2>
+    <h2><span class="secno">4</span>Strengths and weaknesses</h2>
     <p class="section-lede">How well each method covers what matters for indirect losses. The source for each rating is shown under it; “my judgment” marks ratings without a source in the library yet.</p>
     <div id="rating-legend" class="legend"></div>
     <figure class="card">
@@ -77,7 +97,7 @@
   </section>
 
   <section id="references" class="wrap">
-    <h2><span class="secno">4</span>References</h2>
+    <h2><span class="secno">5</span>References</h2>
     <div class="ref-tools">
       <input id="ref-search" type="search" placeholder="Search author, hazard, model…" aria-label="Search references">
       <select id="ref-family" aria-label="Filter by method family"><option value="">All method families</option></select>

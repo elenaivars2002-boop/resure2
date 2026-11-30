@@ -3,6 +3,7 @@
 A small website for stakeholders of the ReSURE2 PhD project. It shows:
 
 - the **methods chart** (spatial scale × economy complexity). Click a method for a short explanation.
+- the **method finder**: tick-box questions (scale, hazard, data, effort, economic effects, communication) that rank the methods live, with reasons, and copy the answers as Markdown
 - the **yes/no guide** for choosing a method, with result boxes coloured by hazard fit
 - the **method-by-hazard** matrix
 - the **evidence map** (paper counts plus the studies per method and scale)
@@ -38,6 +39,8 @@ site/                    ← the website (index.html, assets/)
 | Move a bar in the methods chart | `data/site_content.xlsx` | sheet **Scope chart** (scale 1 = asset, 2 = city, 3 = regional, 4 = global) |
 | Change a rating in the hazard matrix | `data/site_content.xlsx` | sheet **Hazard matrix** |
 | Change the yes/no guide | `data/site_content.xlsx` | sheet **Decision tree** (each row names its parent node and the answer yes/no) |
+| Change a finder question, option or score | `data/site_content.xlsx` | sheet **Method finder** (one row per option; scores per method from −3 = rules it out to 2 = strong fit) |
+| Change which data a method needs | `data/site_content.xlsx` | sheet **Finder data** (x = needed) |
 | Change titles, captions or intro text | `data/site_content.xlsx` | sheet **Text** |
 | Link a reference that has no DOI | `data/site_content.xlsx` | sheet **Extra links** |
 

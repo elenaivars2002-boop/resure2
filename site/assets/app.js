@@ -240,6 +240,133 @@
     });
   })();
 
+
+  /* ---------- method finder ---------- */
+  (function finder() {
+    const F = D.finder;
+    if (!F) { const sec = document.getElementById("finder"); if (sec) sec.remove(); document.querySelector('a[href="#finder"]')?.remove(); return; }
+    const NR = /^not (relevant|sure)/i;
+    // questions in display order: data question goes third
+    const Qs = F.questions.map((q) => ({ ...q, kind: "score" }));
+    if (F.data && F.data.length) {
+      Qs.splice(Math.min(2, Qs.length), 0, {
+        q: "Which data can you get?", type: "multi", kind: "data",
+        options: [...F.data.map((d) => ({ label: d.label, needed: d.needed })), { label: "Not sure yet" }],
+      });
+    }
+    const form = $("#finder-form");
+    Qs.forEach((q, qi) => {
+      const fs = h("fieldset", {}, h("legend", {}, h("span", { class: "qno" }, `Q${qi + 1}.`), q.q,
+        h("span", { class: "qtype" }, q.type === "single" ? "Choose one" : "Tick all that apply")));
+      const opts = h("div", { class: "opts" });
+      q.options.forEach((o, oi) => {
+        const id = `fq${qi}o${oi}`;
+        const inp = h("input", { type: q.type === "single" ? "radio" : "checkbox", name: `fq${qi}`, id, "data-q": qi, "data-o": oi });
+        inp.addEventListener("change", () => {
+          if (inp.checked && q.type !== "single") {
+            const isNR = NR.test(o.label);
+            form.querySelectorAll(`input[name="fq${qi}"]`).forEach((x) => {
+              const other = q.options[+x.dataset.o];
+              if (x !== inp && (isNR || NR.test(other.label))) x.checked = false;
+            });
+          }
+          update();
+        });
+        opts.append(h("label", { for: id, class: NR.test(o.label) ? "nr" : "" }, inp,
+          h("span", {}, o.label, o.hint ? h("span", { class: "hint" }, o.hint) : null)));
+      });
+      fs.append(opts);
+      form.append(fs);
+    });
+
+    const picked = () => Qs.map((q, qi) => [...form.querySelectorAll(`input[name="fq${qi}"]:checked`)].map((x) => q.options[+x.dataset.o]));
+
+    function rank() {
+      const sel = picked();
+      const answered = sel.some((a) => a.length);
+      const res = D.methods.map((m) => ({ m, score: 0, pros: [], cons: [], out: [], missing: [] }));
+      sel.forEach((opts, qi) => {
+        const q = Qs[qi];
+        if (q.kind === "data") {
+          if (!opts.length || opts.some((o) => NR.test(o.label))) return;
+          const have = new Set(opts.map((o) => o.label));
+          q.options.forEach((o) => {
+            if (!o.needed || have.has(o.label)) return;
+            res.forEach((r) => { if (o.needed.includes(r.m.id)) { r.score -= 2; r.missing.push(o.label); } });
+          });
+          return;
+        }
+        opts.forEach((o) => res.forEach((r) => {
+          const v = Number(o.scores[r.m.id] || 0);
+          r.score += v;
+          if (v <= -3) r.out.push(o.label);
+          else if (v >= 2) r.pros.push(o.label);
+          else if (v < 0) r.cons.push(o.label);
+        }));
+      });
+      res.sort((a, b) => (a.out.length > 0) - (b.out.length > 0) || b.score - a.score);
+      return { answered, res, sel };
+    }
+
+    const short = (t) => t.replace(/\s*\(.*?\)\s*/g, " ").replace(/:.*$/, "").trim();
+    function update() {
+      const { answered, res } = rank();
+      const box = $("#finder-result");
+      box.replaceChildren();
+      if (!answered) { box.append(h("p", { class: "fr-empty" }, "Tick at least one answer to see which methods fit best.")); return; }
+      const ok = res.filter((r) => !r.out.length);
+      const best = ok[0];
+      if (best) {
+        box.append(h("div", { class: "fr-best" }, h("span", { class: "k" }, "Best match"),
+          h("button", { class: "linkish n mbtn", type: "button", onclick: () => openMethod(best.m.id) }, best.m.name),
+          h("p", {}, best.m.plain), ok[1] && ok[1].score === best.score ? h("p", {}, h("em", {}, `Tied with ${ok[1].m.name}.`)) : null));
+      }
+      const max = Math.max(1, ...res.map((r) => r.score));
+      box.append(h("ol", { class: "fr-list" }, res.map((r, i) => {
+        const why = [];
+        if (r.out.length) why.push(h("span", { class: "con" }, "Ruled out: " + r.out.map(short).join(", ")));
+        else {
+          if (r.pros.length) why.push(h("span", { class: "pro" }, "+ " + r.pros.map(short).join("; ")));
+          if (r.cons.length) why.push(h("span", { class: "con" }, (why.length ? " · " : "") + "− " + r.cons.map(short).join("; ")));
+          if (r.missing.length) why.push(h("span", { class: "con" }, (why.length ? " · " : "") + "Needs: " + r.missing.map(short).join("; ")));
+        }
+        return h("li", { class: r.out.length ? "out" : r === best ? "top" : "" },
+          h("span", { class: "rk" }, r.out.length ? "–" : String(i + 1)),
+          h("button", { class: "linkish mbtn", type: "button", onclick: () => openMethod(r.m.id) }, r.m.name),
+          h("span", { class: "sc" }, r.out.length ? "out" : String(r.score)),
+          r.out.length ? null : h("span", { class: "bar" }, h("span", { style: `width:${Math.max(0, r.score) / max * 100}%` })),
+          why.length ? h("p", { class: "why" }, why) : null);
+      })));
+    }
+
+    function markdown() {
+      const { res, sel } = rank();
+      const L = ["# Method finder: answers", ""];
+      Qs.forEach((q, qi) => {
+        L.push(`## Q${qi + 1}. ${q.q}`, "");
+        q.options.forEach((o) => L.push(`- [${sel[qi].includes(o) ? "x" : " "}] ${o.label}`));
+        L.push("");
+      });
+      L.push("## Ranking", "");
+      res.forEach((r, i) => L.push(r.out.length ? `- ${r.m.name}: ruled out (${r.out.join(", ")})` : `${i + 1}. **${r.m.name}** (score ${r.score})`));
+      L.push("", `_Generated from ${location.href.split("#")[0]}_`);
+      return L.join("\n");
+    }
+    $("#finder-copy").addEventListener("click", async () => {
+      const md = markdown(), msg = $("#finder-copied");
+      try { await navigator.clipboard.writeText(md); msg.textContent = "Copied."; }
+      catch (e) {
+        const ta = h("textarea", { style: "position:fixed;opacity:0" }); ta.value = md; document.body.append(ta); ta.select();
+        try { document.execCommand("copy"); msg.textContent = "Copied."; } catch (e2) { msg.textContent = "Copy failed."; }
+        ta.remove();
+      }
+      setTimeout(() => (msg.textContent = ""), 2500);
+    });
+    $("#finder-reset").addEventListener("click", () => { form.reset(); update(); });
+    update();
+    window.ReSURE_finderMarkdown = markdown;
+  })();
+
   /* ---------- evidence map: counts heatmap ---------- */
   (function counts() {
     const c = D.evidenceMap.counts;
