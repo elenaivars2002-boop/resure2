@@ -60,8 +60,10 @@ h1 { font-size: 36px; line-height: 1.15; margin: 0 0 12px; font-weight: 700; max
 .status { display: inline-block; margin: 0; font-size: 15px; color: #fff; padding: 2px 0 2px 12px; border-left: 4px solid var(--sand); }
 .status:empty { display: none; }
 .site-nav { position: sticky; top: 0; z-index: 20; background: #fff; border-bottom: 3px solid var(--teal-light); }
-.site-nav .wrap { display: flex; gap: 6px; overflow-x: auto; }
-.site-nav a { white-space: nowrap; text-decoration: none; color: var(--ink-2); font-size: 16px; padding: 11px 12px 9px; border-bottom: 3px solid transparent; margin-bottom: -3px; }
+.site-nav .wrap > a:first-child { margin-left: -12px; }
+.site-nav .wrap { display: flex; gap: 6px; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; -ms-overflow-style: none; }
+.site-nav .wrap::-webkit-scrollbar { display: none; }
+.site-nav a { white-space: nowrap; text-decoration: none; color: var(--ink-2); font-size: 16px; padding: 11px 12px 9px; border-bottom: 3px solid transparent; }
 .site-nav a:hover { color: var(--teal); }
 .site-nav a.active { color: var(--teal); border-bottom-color: var(--coral); }
 
