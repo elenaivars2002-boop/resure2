@@ -2193,7 +2193,7 @@ window.SITE_DATA = {
         "ref": "R71"
        },
        {
-        "t": " (water) (water scarcity, China, network cascade on MRIO)"
+        "t": " (water scarcity, China, network cascade on MRIO)"
        }
       ]
      ],
@@ -4887,7 +4887,7 @@ window.SITE_DATA = {
   },
   {
    "id": "R71",
-   "cite": "Li 2025 (water)",
+   "cite": "Li 2025",
    "full": "Li, J., Liu, M., Shan, Y., Yang, J., Fang, W., Ma, Z., & Bi, J. (2025). Mapping the water-economic cascading risks within a multilayer network of supply chains in China. Environmental Science & Technology, 59(16), 7960-7972.",
    "year": "2025",
    "hazard": "Sudden water scarcity (drought-type shock)",
