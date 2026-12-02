@@ -2186,6 +2186,15 @@ window.SITE_DATA = {
        {
         "t": " (artificial shocks, Japan)"
        }
+      ],
+      [
+       {
+        "t": "Li 2025",
+        "ref": "R71"
+       },
+       {
+        "t": " (water scarcity, China, network cascade on MRIO)"
+       }
       ]
      ],
      [
@@ -2515,10 +2524,10 @@ window.SITE_DATA = {
      "Agent-based / network models",
      0,
      0,
+     3,
      2,
      2,
-     2,
-     6
+     7
     ],
     [
      "Port and transport network models",
@@ -2551,10 +2560,10 @@ window.SITE_DATA = {
      "Unique papers in column",
      1,
      8,
-     40,
+     41,
      14,
      9,
-     68
+     69
     ]
    ]
   },
@@ -4874,6 +4883,20 @@ window.SITE_DATA = {
    "source": "Journal article",
    "note": "From your classified table. Key paper: shows how direct-loss detail changes indirect loss at city scale",
    "link": "https://doi.org/10.1016/j.ijdrr.2024.104285",
+   "linkLabel": "Abstract"
+  },
+  {
+   "id": "R71",
+   "cite": "Li 2025",
+   "full": "Li, J., Liu, M., Shan, Y., Yang, J., Fang, W., Ma, Z., & Bi, J. (2025). Mapping the water-economic cascading risks within a multilayer network of supply chains in China. Environmental Science & Technology, 59(16), 7960-7972.",
+   "year": "2025",
+   "hazard": "Sudden water scarcity (drought-type shock)",
+   "model": "Multilayer network cascade model on a Chinese MRIO table (31 provinces x 42 sectors, 1,302 nodes); threshold-based node failure with a water-related failure threshold; nine adaptation scenarios",
+   "scale": "National (provinces and sectors)",
+   "family": "Agent-based / network models",
+   "source": "Journal article",
+   "note": "Read pages 1-15 and 19-22 only. No monetary loss and no recovery path: outputs are avalanche size and cascade steps. Failure thresholds are assumed (adapted from Gomez et al. 2020)",
+   "link": "https://doi.org/10.1021/acs.est.5c01545",
    "linkLabel": "Abstract"
   }
  ],
