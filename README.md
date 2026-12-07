@@ -44,6 +44,7 @@ site/                    ← the website (index.html, assets/)
 | Change the step-by-step comparison | `data/site_content.xlsx` | sheets **Method ladder** and **Method side tracks** (the example text is `ladder_example` in **Text**) |
 | Change a finder question, option or score | `data/site_content.xlsx` | sheet **Method finder** (one row per option; scores per method from −3 = rules it out to 2 = strong fit) |
 | Change which data a method needs | `data/site_content.xlsx` | sheet **Finder data** (x = needed) |
+| Change the info pop-ups on the Strengths table columns | `data/site_content.xlsx` | sheet **Column help** |
 | Change titles, captions or intro text | `data/site_content.xlsx` | sheet **Text** |
 | Link a reference that has no DOI | `data/site_content.xlsx` | sheet **Extra links** |
 
@@ -61,3 +62,5 @@ python scripts/build_data.py
 ```
 
 Then open `site/index.html` in your browser. No server is needed.
+
+**Private notes.** The *Flag or note* column of the References sheet is never published: the build script leaves it out of the site data.

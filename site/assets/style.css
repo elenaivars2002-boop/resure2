@@ -321,3 +321,15 @@ button.fnode:hover { box-shadow: 3px 3px 0 var(--ink); }
   .ladder .ld, .ladder .lx { grid-column: 2; }
 }
 .intro .cite { font-weight: 400; }
+
+/* ---------- column info pop-ups ---------- */
+.info { font-family: var(--font); font-style: italic; font-weight: 700; font-size: 12px; line-height: 1; width: 17px; height: 17px; margin-left: 6px; padding: 0; vertical-align: 1px; border: 0; background: var(--coral); color: #fff; cursor: pointer; }
+.info:hover, .info[aria-expanded="true"] { background: var(--teal); }
+.info:focus-visible { outline: 3px solid var(--coral); outline-offset: 2px; }
+.popover { position: absolute; z-index: 60; background: #fff; border: 2px solid var(--teal); border-top-width: 5px; box-shadow: 4px 4px 0 rgba(31,42,46,.18); padding: 12px 16px 14px; font-size: 15px; line-height: 1.45; }
+.popover p { margin: 0 0 8px; }
+.popover p:last-child { margin-bottom: 0; }
+.popover .pop-title { font-weight: 700; color: var(--teal-dark); padding-right: 22px; font-size: 16px; }
+.popover .pop-why { color: var(--ink-2); font-size: 14.5px; }
+.popover .pop-why strong { color: var(--coral); }
+.pop-close { position: absolute; top: 4px; right: 8px; border: 0; background: none; font-size: 22px; cursor: pointer; color: var(--muted); font-family: var(--font); }

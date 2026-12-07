@@ -1510,6 +1510,48 @@ window.SITE_DATA = {
    }
   ]
  },
+ "columnHelp": {
+  "Simple, low data need": {
+   "what": "Whether the method can be applied quickly, with data that are easy to get.",
+   "why": "Useful for a first estimate or when time and data are limited."
+  },
+  "Links between sectors": {
+   "what": "Whether the method follows how a loss in one industry spreads to the industries that supply it and the industries that buy from it.",
+   "why": "Most indirect losses happen in firms that were never flooded themselves, but depend on one that was."
+  },
+  "Links between regions": {
+   "what": "Whether the method follows losses across regions and countries through trade.",
+   "why": "A port city's disaster can cause losses far away; without regional links these stay invisible."
+  },
+  "Recovery over time": {
+   "what": "Whether the method shows how losses develop week by week or month by month after the event, until the economy has recovered, instead of giving one total.",
+   "why": "The total indirect loss depends strongly on how long recovery takes, and policies (such as faster reconstruction) act on that timing."
+  },
+  "Prices and substitution": {
+   "what": "Whether prices can change after the disaster, and whether firms and households can switch to other suppliers or products.",
+   "why": "Switching to other suppliers reduces losses, so methods without it tend to overstate them; price rises pass costs on to other firms and households."
+  },
+  "Capacity limits": {
+   "what": "Whether the method knows that damaged firms, and the firms that would replace them, cannot produce more than their remaining capacity (bottlenecks).",
+   "why": "Without limits, a model assumes lost production can be made up elsewhere at once, which tends to understate losses after large events."
+  },
+  "Detailed hazard link (e.g. flood maps)": {
+   "what": "Whether the method can use detailed hazard information directly, such as flood maps showing which buildings are under water and how deep, instead of one damage figure for the whole area.",
+   "why": "Links losses to specific places, so adaptation measures (dikes, green infrastructure) can be compared location by location."
+  },
+  "Easy to explain": {
+   "what": "How easily non-specialists can follow how the method works and why the results come out as they do.",
+   "why": "Results that decision makers cannot follow are less likely to be trusted or used."
+  },
+  "Data needed": {
+   "what": "The main data the method requires.",
+   "why": ""
+  },
+  "Data effort": {
+   "what": "How much work it takes to collect and prepare that data: from low (public tables, days) to high (several datasets or models, months).",
+   "why": "Often decides in practice which method is feasible within a project."
+  }
+ },
  "evidenceMap": {
   "header": [
    "Method family",
@@ -3985,7 +4027,6 @@ window.SITE_DATA = {
    "scale": "Regional (three rural counties)",
    "family": "Model comparisons / uncertainty",
    "source": "Journal article",
-   "note": "Bib says 2018 (online); issue year is 2019. Abstract checked. Loss estimates differ across models",
    "link": "https://doi.org/10.1111/risa.13006",
    "linkLabel": "Abstract"
   },
@@ -3999,7 +4040,6 @@ window.SITE_DATA = {
    "scale": "National (Austria)",
    "family": "Model comparisons / uncertainty",
    "source": "Working paper / report",
-   "note": "Bib has no journal or DOI (MacroMode WP2 report). Model list from your classified table",
    "link": "https://scholar.google.com/scholar?q=Bachner%2C%20G.%2C%20Knittel%2C%20N.%2C%20Poledna%2C%20S.%2C%20Hochrainer-Stigler%2C%20S.%2C%20Reiter%2C%20K.%2C%20%26%20Pflug%2C%20G.%20%282022%29.%20Revealing%20the%20indirect%20risks%20of%20flood%20events%3A%20A%20multi-model%20assessment%20for%20Austria.",
    "linkLabel": "Search"
   },
@@ -4013,7 +4053,6 @@ window.SITE_DATA = {
    "scale": "Global",
    "family": "Review / qualitative",
    "source": "Journal review",
-   "note": "",
    "link": "https://doi.org/10.1002/wcc.508",
    "linkLabel": "Abstract"
   },
@@ -4027,7 +4066,6 @@ window.SITE_DATA = {
    "scale": "Sub-national + national",
    "family": "CGE",
    "source": "Journal article",
-   "note": "Check full author list",
    "link": "https://doi.org/10.1016/j.envsoft.2014.09.016",
    "linkLabel": "Abstract"
   },
@@ -4041,7 +4079,6 @@ window.SITE_DATA = {
    "scale": "National (Tanzania)",
    "family": "Agent-based / network models",
    "source": "Journal article",
-   "note": "Flood link is through damaged roads, not inundation maps",
    "link": "https://doi.org/10.1038/s41893-020-00649-4",
    "linkLabel": "Abstract"
   },
@@ -4055,7 +4092,6 @@ window.SITE_DATA = {
    "scale": "Global",
    "family": "Static IO / MRIO",
    "source": "Working paper",
-   "note": "Conference version (GRASFI 2025) is the PDF you shared; its Example 1 has inconsistent numbers",
    "link": "https://doi.org/10.2139/ssrn.4792467",
    "linkLabel": "Abstract"
   },
@@ -4069,7 +4105,6 @@ window.SITE_DATA = {
    "scale": "Regional + national (Italy)",
    "family": "Static IO / MRIO",
    "source": "Journal article",
-   "note": "Strong example of a detailed hazard link inside IO",
    "link": "https://doi.org/10.1016/j.jebo.2025.106896",
    "linkLabel": "Abstract"
   },
@@ -4083,7 +4118,6 @@ window.SITE_DATA = {
    "scale": "Global / cross-scale",
    "family": "Review / qualitative",
    "source": "Assessment report",
-   "note": "",
    "link": "https://doi.org/10.1017/9781009325844.008",
    "linkLabel": "Abstract"
   },
@@ -4097,7 +4131,6 @@ window.SITE_DATA = {
    "scale": "Regional (NUTS2, EU-wide)",
    "family": "CGE",
    "source": "Journal article",
-   "note": "Your attachment table said volume 15; the reference list says 16(1)",
    "link": "https://doi.org/10.1038/s41598-026-58068-y",
    "linkLabel": "Abstract"
   },
@@ -4111,7 +4144,6 @@ window.SITE_DATA = {
    "scale": "City + national ripples",
    "family": "ARIO / dynamic IO",
    "source": "Journal article",
-   "note": "",
    "link": "https://doi.org/10.1038/s44284-025-00372-1",
    "linkLabel": "Abstract"
   },
@@ -4125,7 +4157,6 @@ window.SITE_DATA = {
    "scale": "Regional (Guangdong Province)",
    "family": "CGE",
    "source": "Journal article",
-   "note": "Abstract checked. Direct impact is a risk index, not depth-damage curves. Your table gives scale as 'local to global (case: Guangdong)'",
    "link": "https://doi.org/10.3390/su12218980",
    "linkLabel": "Abstract"
   },
@@ -4139,7 +4170,6 @@ window.SITE_DATA = {
    "scale": "Regional (Great Lakes)",
    "family": "Hybrid MRIA / IO with optimisation",
    "source": "Journal article",
-   "note": "From the earlier library export, not in the newest synthesis table",
    "link": "https://doi.org/10.1080/09535314.2020.1805414",
    "linkLabel": "Abstract"
   },
@@ -4153,7 +4183,6 @@ window.SITE_DATA = {
    "scale": "Regional (Louisiana)",
    "family": "ARIO / dynamic IO",
    "source": "Journal article",
-   "note": "",
    "link": "https://doi.org/10.1111/j.1539-6924.2008.01046.x",
    "linkLabel": "Abstract"
   },
@@ -4167,7 +4196,6 @@ window.SITE_DATA = {
    "scale": "City (Copenhagen)",
    "family": "ARIO / dynamic IO",
    "source": "Journal article",
-   "note": "Appears twice in the synthesis table (as 'Hallegatte 2011' and as 'Koks 2010'): it is one paper, 2010",
    "link": "https://doi.org/10.1007/s10584-010-9978-3",
    "linkLabel": "Abstract"
   },
@@ -4181,7 +4209,6 @@ window.SITE_DATA = {
    "scale": "National (US), census-block resolution",
    "family": "Depth-damage / catastrophe models",
    "source": "Technical manual",
-   "note": "Authors and URL missing in the synthesis",
    "link": "https://scholar.google.com/scholar?q=%20%282025%29.%20Hazus%20Flood%20Model%20Technical%20Manual.%20FEMA.",
    "linkLabel": "Search"
   },
@@ -4195,7 +4222,6 @@ window.SITE_DATA = {
    "scale": "National (Austria)",
    "family": "Model comparisons / uncertainty",
    "source": "Technical report",
-   "note": "IIASA / Wegener Center fact sheet; same project as Bachner 2022: read only one",
    "link": "https://scholar.google.com/scholar?q=Hochrainer-Stigler%2C%20S.%2C%20Poledna%2C%20S.%2C%20Knittel%2C%20N.%2C%20Bachner%2C%20G.%2C%20%26%20Reiter%2C%20K.%20%282022%29.%20Modelling%20the%20indirect%20impacts%20of%20flood%20risks%20in%20Austria.",
    "linkLabel": "Search"
   },
@@ -4209,7 +4235,6 @@ window.SITE_DATA = {
    "scale": "National (Japan)",
    "family": "Agent-based / network models",
    "source": "Journal article",
-   "note": "Shocks are artificial, not a modelled climate hazard",
    "link": "https://doi.org/10.1371/journal.pone.0213648",
    "linkLabel": "Abstract"
   },
@@ -4223,7 +4248,6 @@ window.SITE_DATA = {
    "scale": "City (coastal cities)",
    "family": "Project document",
    "source": "Own draft",
-   "note": "Own draft: not evidence",
    "link": "",
    "linkLabel": ""
   },
@@ -4237,7 +4261,6 @@ window.SITE_DATA = {
    "scale": "Regional (Spain)",
    "family": "ARIO / dynamic IO",
    "source": "Journal article",
-   "note": "",
    "link": "https://doi.org/10.1007/s11069-013-0788-6",
    "linkLabel": "Abstract"
   },
@@ -4251,7 +4274,6 @@ window.SITE_DATA = {
    "scale": "Provincial (Hubei, 16 regions)",
    "family": "Static IO / MRIO",
    "source": "Journal article",
-   "note": "From your classified table",
    "link": "https://doi.org/10.1016/j.jenvman.2023.117845",
    "linkLabel": "Abstract"
   },
@@ -4265,7 +4287,6 @@ window.SITE_DATA = {
    "scale": "Provincial (Guangdong)",
    "family": "Model comparisons / uncertainty",
    "source": "Journal article",
-   "note": "From your classified table; static vs dynamic IO compared",
    "link": "https://doi.org/10.3390/su12187347",
    "linkLabel": "Abstract"
   },
@@ -4279,7 +4300,6 @@ window.SITE_DATA = {
    "scale": "National",
    "family": "Flood footprint (hydrodynamic + IO)",
    "source": "Journal article",
-   "note": "Volume and pages missing in the synthesis",
    "link": "https://doi.org/10.1016/j.ecolecon.2007.12.022",
    "linkLabel": "Abstract"
   },
@@ -4293,7 +4313,6 @@ window.SITE_DATA = {
    "scale": "Multi-regional (Germany + Europe), local disaster",
    "family": "ARIO / dynamic IO",
    "source": "Journal article",
-   "note": "From your classified table. Key paper: tests ARIO on a local flood",
    "link": "https://doi.org/10.1088/2634-4505/ad8375",
    "linkLabel": "Abstract"
   },
@@ -4307,7 +4326,6 @@ window.SITE_DATA = {
    "scale": "Local case + global scope",
    "family": "Model comparisons / uncertainty",
    "source": "Thesis",
-   "note": "Thesis: use for the uncertainty argument, cite the papers inside it",
    "link": "https://doi.org/10.70675/cb4449b5z353fz483ezb8c5zf47de8f5a937",
    "linkLabel": "Abstract"
   },
@@ -4321,7 +4339,6 @@ window.SITE_DATA = {
    "scale": "National (US firms), global links",
    "family": "Econometric (observed shocks)",
    "source": "Journal article",
-   "note": "Observed data, not a simulation: useful to validate models",
    "link": "https://doi.org/10.1111/roie.12541",
    "linkLabel": "Abstract"
   },
@@ -4335,7 +4352,6 @@ window.SITE_DATA = {
    "scale": "Regional / Europe-wide",
    "family": "CGE",
    "source": "Journal article",
-   "note": "Year mismatch: your table says 2024, your reference list says 2023 (the DOI suggests online 2023, issue 2024)",
    "link": "https://doi.org/10.1080/09535314.2023.2272211",
    "linkLabel": "Abstract"
   },
@@ -4349,7 +4365,6 @@ window.SITE_DATA = {
    "scale": "Regional (EU-wide), including port region",
    "family": "Hybrid MRIA / IO with optimisation",
    "source": "Journal article",
-   "note": "",
    "link": "https://doi.org/10.1080/09535314.2016.1232701",
    "linkLabel": "Abstract"
   },
@@ -4363,7 +4378,6 @@ window.SITE_DATA = {
    "scale": "Local / city",
    "family": "Flood footprint (hydrodynamic + IO)",
    "source": "Journal article",
-   "note": "Online 2014, issue 2015. Closest prior art for your Rotterdam/Amsterdam case",
    "link": "https://doi.org/10.1111/risa.12300",
    "linkLabel": "Abstract"
   },
@@ -4377,7 +4391,6 @@ window.SITE_DATA = {
    "scale": "Continental (EU)",
    "family": "Hybrid MRIA / IO with optimisation",
    "source": "Journal article",
-   "note": "Your table calls it MRIA/ARARIO; check that label in the paper",
    "link": "https://doi.org/10.1088/1748-9326/ab3306",
    "linkLabel": "Abstract"
   },
@@ -4391,7 +4404,6 @@ window.SITE_DATA = {
    "scale": "Regional (Po basin) + national",
    "family": "Model comparisons / uncertainty",
    "source": "Journal article",
-   "note": "Your table lists the authors as Koks, Bockarjova, de Moel & Aerts; the bib export lists Koks, Carrera, Jonkeren et al. Check the paper",
    "link": "https://doi.org/10.5194/nhess-16-1911-2016",
    "linkLabel": "Abstract"
   },
@@ -4405,7 +4417,6 @@ window.SITE_DATA = {
    "scale": "Global (econometric)",
    "family": "Econometric (observed shocks)",
    "source": "Journal article",
-   "note": "",
    "link": "https://doi.org/10.1007/s10640-021-00541-5",
    "linkLabel": "Abstract"
   },
@@ -4419,7 +4430,6 @@ window.SITE_DATA = {
    "scale": "Global",
    "family": "Static IO / MRIO",
    "source": "White paper (grey literature)",
-   "note": "Not peer reviewed; use cautiously",
    "link": "https://scholar.google.com/scholar?q=Kuyer%2C%20J.%2C%20%26%20Gottlieb%2C%20I.%20%282025%29.%20Indirect%20climate%20risk%20in%20financial%20analysis.",
    "linkLabel": "Search"
   },
@@ -4433,7 +4443,6 @@ window.SITE_DATA = {
    "scale": "Cross-sector",
    "family": "Review / qualitative",
    "source": "Journal article",
-   "note": "The synthesis table calls this 'Schutzer et al. (2020)', but the reference list gives Lawrence et al.; verify",
    "link": "https://doi.org/10.1016/j.crm.2020.100234",
    "linkLabel": "Abstract"
   },
@@ -4447,7 +4456,6 @@ window.SITE_DATA = {
    "scale": "National + regional (Australia)",
    "family": "Static IO / MRIO",
    "source": "Journal article",
-   "note": "",
    "link": "https://doi.org/10.5194/nhess-19-137-2019",
    "linkLabel": "Abstract"
   },
@@ -4461,7 +4469,6 @@ window.SITE_DATA = {
    "scale": "Global",
    "family": "Static IO / MRIO",
    "source": "Preprint",
-   "note": "Preprint, not peer reviewed. Author order differs: your table says Li & Lenzen, your reference list says Lenzen & Li",
    "link": "https://doi.org/10.21203/rs.3.rs-7012657/v1",
    "linkLabel": "Abstract"
   },
@@ -4475,7 +4482,6 @@ window.SITE_DATA = {
    "scale": "Regional (London)",
    "family": "ARIO / dynamic IO",
    "source": "Journal article",
-   "note": "Abstract checked. About 70 months to recover under proportional rationing. Hypothetical scenario",
    "link": "https://doi.org/10.1111/risa.12040",
    "linkLabel": "Abstract"
   },
@@ -4489,7 +4495,6 @@ window.SITE_DATA = {
    "scale": "Regional (Liaoning)",
    "family": "ARIO / dynamic IO",
    "source": "Journal article",
-   "note": "From your classified table. Low priority: sea ice is not one of your hazards",
    "link": "https://doi.org/10.17736/ijope.2019.ik04",
    "linkLabel": "Abstract"
   },
@@ -4503,7 +4508,6 @@ window.SITE_DATA = {
    "scale": "City + regional spillovers",
    "family": "Static IO / MRIO",
    "source": "Journal article",
-   "note": "Reports indirect effects several times larger than direct damage (2.43x in the Consensus summary)",
    "link": "https://doi.org/10.1016/j.jenvman.2024.120068",
    "linkLabel": "Abstract"
   },
@@ -4517,7 +4521,6 @@ window.SITE_DATA = {
    "scale": "Provincial + inter-regional spillovers (China)",
    "family": "Static IO / MRIO",
    "source": "Journal article",
-   "note": "From your classified table",
    "link": "https://doi.org/10.3390/ijerph20054509",
    "linkLabel": "Abstract"
   },
@@ -4531,7 +4534,6 @@ window.SITE_DATA = {
    "scale": "Multiregional (23 regions in Austria, Czech Republic, Germany)",
    "family": "Flood footprint (hydrodynamic + IO)",
    "source": "Journal article",
-   "note": "",
    "link": "https://doi.org/10.1111/risa.13497",
    "linkLabel": "Abstract"
   },
@@ -4545,7 +4547,6 @@ window.SITE_DATA = {
    "scale": "Global (from a local shock)",
    "family": "Agent-based / network models",
    "source": "Journal article",
-   "note": "Directly shows how a local shock spreads to global scale",
    "link": "https://doi.org/10.1088/1748-9326/ac39c0",
    "linkLabel": "Abstract"
   },
@@ -4559,7 +4560,6 @@ window.SITE_DATA = {
    "scale": "Regional / theoretical",
    "family": "Agent-based / network models",
    "source": "Journal article",
-   "note": "Stylised shock, not a specific hazard",
    "link": "https://doi.org/10.1038/s41598-021-99343-4",
    "linkLabel": "Abstract"
   },
@@ -4573,7 +4573,6 @@ window.SITE_DATA = {
    "scale": "Regional (Europe, Africa, Australia)",
    "family": "Review / qualitative",
    "source": "Journal article",
-   "note": "Key paper: one of the few library items on heat and drought",
    "link": "https://doi.org/10.1371/journal.pclm.0000057",
    "linkLabel": "Abstract"
   },
@@ -4587,7 +4586,6 @@ window.SITE_DATA = {
    "scale": "National + regional (Germany)",
    "family": "Hybrid MRIA / IO with optimisation",
    "source": "Journal article",
-   "note": "",
    "link": "https://doi.org/10.1080/17421772.2017.1300680",
    "linkLabel": "Abstract"
   },
@@ -4601,7 +4599,6 @@ window.SITE_DATA = {
    "scale": "Global",
    "family": "Agent-based / network models",
    "source": "Journal article",
-   "note": "Main method paper for Acclimate",
    "link": "https://doi.org/10.1016/j.jedc.2017.08.001",
    "linkLabel": "Abstract"
   },
@@ -4615,7 +4612,6 @@ window.SITE_DATA = {
    "scale": "Regional (county)",
    "family": "CGE",
    "source": "Journal article",
-   "note": "From your classified table",
    "link": "https://doi.org/10.1029/2022WR033474",
    "linkLabel": "Abstract"
   },
@@ -4629,7 +4625,6 @@ window.SITE_DATA = {
    "scale": "City / regional",
    "family": "Project document",
    "source": "Project document",
-   "note": "Project document: not external evidence; do not cite for method claims",
    "link": "",
    "linkLabel": ""
   },
@@ -4643,7 +4638,6 @@ window.SITE_DATA = {
    "scale": "National (US)",
    "family": "Depth-damage / catastrophe models",
    "source": "Methodology paper",
-   "note": "Journal and DOI missing in the synthesis",
    "link": "https://doi.org/10.1061/(ASCE)1527-6988(2006)7:2(60)",
    "linkLabel": "Abstract"
   },
@@ -4657,7 +4651,6 @@ window.SITE_DATA = {
    "scale": "National + regional",
    "family": "Static IO / MRIO",
    "source": "Journal article",
-   "note": "",
    "link": "https://doi.org/10.1016/j.jhydrol.2015.04.030",
    "linkLabel": "Abstract"
   },
@@ -4671,7 +4664,6 @@ window.SITE_DATA = {
    "scale": "Regional (federal states)",
    "family": "Supply-side (Ghosh) IO",
    "source": "Journal article",
-   "note": "",
    "link": "https://doi.org/10.1371/journal.pone.0212932",
    "linkLabel": "Abstract"
   },
@@ -4685,7 +4677,6 @@ window.SITE_DATA = {
    "scale": "Global",
    "family": "ARIO / dynamic IO",
    "source": "Journal article",
-   "note": "The synthesis table calls this 'Li et al. (2024)'; the reference list gives Sun et al. Verify authors",
    "link": "https://doi.org/10.1038/s41586-024-07147-z",
    "linkLabel": "Abstract"
   },
@@ -4699,7 +4690,6 @@ window.SITE_DATA = {
    "scale": "Global (business interruption only)",
    "family": "Depth-damage / catastrophe models",
    "source": "Journal article",
-   "note": "Stops at business interruption: no supply-chain propagation",
    "link": "https://doi.org/10.3390/w14060967",
    "linkLabel": "Abstract"
   },
@@ -4713,7 +4703,6 @@ window.SITE_DATA = {
    "scale": "City (Beijing)",
    "family": "CGE",
    "source": "Journal article",
-   "note": "From your classified table; same city as Liu 2024",
    "link": "https://doi.org/10.1016/j.ijdrr.2019.101246",
    "linkLabel": "Abstract"
   },
@@ -4727,7 +4716,6 @@ window.SITE_DATA = {
    "scale": "National (Thailand)",
    "family": "CGE",
    "source": "Journal article",
-   "note": "Model taken from your classified table; I have not seen the abstract",
    "link": "https://doi.org/10.1029/2019WR026092",
    "linkLabel": "Abstract"
   },
@@ -4741,7 +4729,6 @@ window.SITE_DATA = {
    "scale": "Local (property level)",
    "family": "Empirical / survey loss models",
    "source": "Conference paper",
-   "note": "Source of the space-time classification (MEDIS project)",
    "link": "https://gfzpublic.gfz-potsdam.de/pubman/item/item_6063_14/component/file_6064/98_Thieken.pdf",
    "linkLabel": "Full text (PDF)"
   },
@@ -4755,7 +4742,6 @@ window.SITE_DATA = {
    "scale": "National (Netherlands)",
    "family": "Review / qualitative",
    "source": "Report",
-   "note": "",
    "link": "https://scholar.google.com/scholar?q=Van%20Marle%2C%20M.%2C%20Meijer%2C%20L.%2C%20Van%20den%20Brink%2C%20P.%2C%20%26%20Leentvaar%2C%20E.%20%282026%29.%20Klimaatdreigingen%2C%20bijbehorende%20cascade-effecten%20en%20gevolgen%20voor%20crisisrespons.%20Deltares%2C%20TNO%2C%20NIPV.",
    "linkLabel": "Search"
   },
@@ -4769,7 +4755,6 @@ window.SITE_DATA = {
    "scale": "Multi-scale empirical (US, Australia, global)",
    "family": "Port and transport network models",
    "source": "Journal article",
-   "note": "From your classified table",
    "link": "https://doi.org/10.1016/j.trd.2020.102393",
    "linkLabel": "Abstract"
   },
@@ -4783,7 +4768,6 @@ window.SITE_DATA = {
    "scale": "Global (1,378 ports)",
    "family": "Port and transport network models",
    "source": "Journal article",
-   "note": "Your reference list says 2021; the journal volume 13 is 2022",
    "link": "https://doi.org/10.1038/s41467-022-32070-0",
    "linkLabel": "Abstract"
   },
@@ -4797,7 +4781,6 @@ window.SITE_DATA = {
    "scale": "Local, regional and global",
    "family": "Port and transport network models",
    "source": "Journal article",
-   "note": "From your classified table. Directly about multi-scale propagation",
    "link": "https://doi.org/10.1057/s41278-021-00204-8",
    "linkLabel": "Abstract"
   },
@@ -4811,7 +4794,6 @@ window.SITE_DATA = {
    "scale": "Global (1,340 ports)",
    "family": "Port and transport network models",
    "source": "Journal article",
-   "note": "From your classified table. Relevant to your Rotterdam / Amsterdam port case",
    "link": "https://doi.org/10.1038/s43247-022-00656-7",
    "linkLabel": "Abstract"
   },
@@ -4825,7 +4807,6 @@ window.SITE_DATA = {
    "scale": "Global (1,320 ports, 207 countries)",
    "family": "Port and transport network models",
    "source": "Journal article",
-   "note": "From your classified table",
    "link": "https://doi.org/10.1038/s41558-023-01754-w",
    "linkLabel": "Abstract"
   },
@@ -4839,7 +4820,6 @@ window.SITE_DATA = {
    "scale": "Global (77 countries)",
    "family": "ARIO / dynamic IO",
    "source": "Journal article",
-   "note": "From your classified table. Check whether it fits ARIO or a separate dynamic IO family",
    "link": "https://doi.org/10.1016/j.ecolecon.2026.109054",
    "linkLabel": "Abstract"
   },
@@ -4853,7 +4833,6 @@ window.SITE_DATA = {
    "scale": "Global",
    "family": "Static IO / MRIO",
    "source": "Journal article",
-   "note": "Listed twice in the synthesis (two copies)",
    "link": "https://doi.org/10.1016/j.accre.2025.07.001",
    "linkLabel": "Abstract"
   },
@@ -4867,7 +4846,6 @@ window.SITE_DATA = {
    "scale": "Global",
    "family": "Agent-based / network models",
    "source": "Journal article",
-   "note": "",
    "link": "https://doi.org/10.1038/s41558-018-0173-2",
    "linkLabel": "Abstract"
   },
@@ -4881,7 +4859,6 @@ window.SITE_DATA = {
    "scale": "Regional (Hubei + other economic zones)",
    "family": "CGE",
    "source": "Journal article",
-   "note": "From your classified table. Shows how traffic disruption enters a CGE",
    "link": "https://doi.org/10.1007/s13753-023-00500-2",
    "linkLabel": "Abstract"
   },
@@ -4895,7 +4872,6 @@ window.SITE_DATA = {
    "scale": "Regional (river basin)",
    "family": "Static IO / MRIO",
    "source": "Journal article",
-   "note": "Classified from title only; read abstract",
    "link": "https://doi.org/10.1088/2515-7620/adca96",
    "linkLabel": "Abstract"
   },
@@ -4909,7 +4885,6 @@ window.SITE_DATA = {
    "scale": "Regional economy (hypothetical example)",
    "family": "Flood footprint (hydrodynamic + IO)",
    "source": "Journal article",
-   "note": "Abstract checked and consistent with your table",
    "link": "https://doi.org/10.1016/j.jhydrol.2019.124204",
    "linkLabel": "Abstract"
   },
@@ -4923,7 +4898,6 @@ window.SITE_DATA = {
    "scale": "National (China)",
    "family": "CGE",
    "source": "Journal article",
-   "note": "From your classified table. Useful for linking climate scenarios to a CGE",
    "link": "https://doi.org/10.1016/j.techfore.2021.120765",
    "linkLabel": "Abstract"
   },
@@ -4937,7 +4911,6 @@ window.SITE_DATA = {
    "scale": "Cross-scale",
    "family": "Depth-damage / catastrophe models",
    "source": "Journal review",
-   "note": "",
    "link": "https://doi.org/10.1146/annurev-resource-101822-105702",
    "linkLabel": "Abstract"
   },
@@ -4951,7 +4924,6 @@ window.SITE_DATA = {
    "scale": "City (Wuhan) + ripples to province and country",
    "family": "ARIO / dynamic IO",
    "source": "Journal article",
-   "note": "From your classified table. Key paper: shows how direct-loss detail changes indirect loss at city scale",
    "link": "https://doi.org/10.1016/j.ijdrr.2024.104285",
    "linkLabel": "Abstract"
   },
@@ -4965,7 +4937,6 @@ window.SITE_DATA = {
    "scale": "National (provinces and sectors)",
    "family": "Agent-based / network models",
    "source": "Journal article",
-   "note": "Read pages 1-15 and 19-22 only. No monetary loss and no recovery path: outputs are avalanche size and cascade steps. Failure thresholds are assumed (adapted from Gomez et al. 2020)",
    "link": "https://doi.org/10.1021/acs.est.5c01545",
    "linkLabel": "Abstract"
   }

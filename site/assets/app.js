@@ -125,7 +125,7 @@
       r.linkLabel === "Search" ? "Search for this reference ↗" : r.linkLabel === "Abstract" ? "Read the abstract ↗" : r.linkLabel + " ↗") : null;
     showDrawer(h("div", {}, back, h("p", { class: "kicker" }, "Reference"), h("h3", { id: "drawer-title" }, r.cite),
       h("dl", {}, field("Full reference", r.full), field("Hazard modelled", r.hazard), field("Model used", r.model),
-        field("Scale of effect", r.scale), field("Method family", r.family), field("Source type", r.source), field("Note", r.note)),
+        field("Scale of effect", r.scale), field("Method family", r.family), field("Source type", r.source)),
       link,
       h("p", {}, h("a", { href: "#ref-" + r.id, onclick: () => { closeDrawer(); flashRow(r.id); } }, "Show in reference list"))));
     if (prev) history.push({ type: "ref", id: rid });
@@ -490,13 +490,46 @@
     t.querySelectorAll("li").forEach((li) => li.childNodes.forEach((n) => { if (n.nodeType === 3) li.replaceChild(h("span", { class: "qual" }, n.textContent), n); }));
   })();
 
+
+  /* ---------- column info pop-ups ---------- */
+  const pop = h("div", { class: "popover", role: "dialog", hidden: true });
+  document.body.append(pop);
+  let popBtn = null;
+  function hideHelp() {
+    pop.hidden = true;
+    if (popBtn) { popBtn.setAttribute("aria-expanded", "false"); popBtn = null; }
+  }
+  function showHelp(btn, title, info) {
+    if (popBtn === btn) { hideHelp(); return; }
+    hideHelp();
+    pop.replaceChildren(
+      h("button", { class: "pop-close", type: "button", "aria-label": "Close", onclick: hideHelp }, "×"),
+      h("p", { class: "pop-title" }, title),
+      h("p", {}, info.what),
+      info.why ? h("p", { class: "pop-why" }, h("strong", {}, "Why it matters: "), info.why) : null);
+    pop.hidden = false;
+    const r = btn.getBoundingClientRect(), w = Math.min(340, window.innerWidth - 24);
+    pop.style.width = w + "px";
+    pop.style.left = Math.max(12, Math.min(window.innerWidth - w - 12, r.left + r.width / 2 - w / 2)) + window.scrollX + "px";
+    pop.style.top = r.bottom + 8 + window.scrollY + "px";
+    btn.setAttribute("aria-expanded", "true");
+    popBtn = btn;
+  }
+  document.addEventListener("click", (e) => { if (!pop.hidden && !pop.contains(e.target)) hideHelp(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") hideHelp(); });
+  window.addEventListener("resize", hideHelp);
+  document.querySelectorAll(".scroll-x").forEach((el) => el.addEventListener("scroll", hideHelp, { passive: true }));
+
   /* ---------- strengths & weaknesses ---------- */
   (function strengths() {
     const st = D.strengths, t = $("#strengths-table");
     const lg = $("#rating-legend");
     [["Strong", "Strong"], ["Partly", "Partly"], ["Weak", "Weak"], ["Not", "Not covered"]].forEach(([k, l]) =>
       lg.append(h("span", { class: `rating rt-${k}` }, l)));
-    t.append(h("thead", {}, h("tr", {}, st.header.map((x) => h("th", {}, x)))));
+    const help = D.columnHelp || {};
+    t.append(h("thead", {}, h("tr", {}, st.header.map((x) => h("th", {}, x,
+      help[x] ? h("button", { class: "info", type: "button", "aria-label": `What does “${x}” mean?`, "aria-expanded": "false",
+        onclick: (e) => { e.stopPropagation(); showHelp(e.currentTarget, x, help[x]); } }, "i") : null)))));
     const body = h("tbody");
     st.rows.forEach((r) => {
       body.append(h("tr", {}, h("th", {}, methodButton(r.method, methodIdFor(r.method))),
@@ -514,7 +547,7 @@
   function renderRefs() {
     const q = norm($("#ref-search").value), f = fam.value;
     const list = D.references
-      .filter((r) => (!f || r.family === f) && (!q || norm([r.cite, r.full, r.hazard, r.model, r.scale, r.family, r.note].join(" ")).includes(q)))
+      .filter((r) => (!f || r.family === f) && (!q || norm([r.cite, r.full, r.hazard, r.model, r.scale, r.family].join(" ")).includes(q)))
       .sort((a, b) => (a[sortKey] || "").localeCompare(b[sortKey] || "", undefined, { numeric: true }) * sortDir);
     const t = $("#ref-table");
     t.replaceChildren(
@@ -522,7 +555,7 @@
         l, k === sortKey ? (sortDir > 0 ? " ▲" : " ▼") : "")))),
       h("tbody", {}, list.map((r) => h("tr", { id: "ref-" + r.id },
         h("th", {}, h("button", { class: "linkish", type: "button", onclick: () => openRef(r.id) }, r.cite)),
-        h("td", {}, h("span", { class: "full" }, r.full), r.note ? h("span", { class: "note" }, r.note) : null),
+        h("td", {}, h("span", { class: "full" }, r.full)),
         h("td", {}, r.hazard), h("td", {}, r.model), h("td", {}, r.scale), h("td", {}, r.family),
         h("td", {}, r.link ? h("a", { class: "abs" + (r.linkLabel === "Search" ? " search" : ""), href: r.link, target: "_blank", rel: "noopener",
           title: r.linkLabel === "Search" ? "No DOI recorded: opens a Google Scholar search" : r.link },

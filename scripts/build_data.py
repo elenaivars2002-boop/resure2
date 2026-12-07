@@ -80,7 +80,7 @@ def load_references(wb, extra_links):
             "scale": g("Scale of effect"),
             "family": g("Method family"),
             "source": g("Source type"),
-            "note": g("Flag or note"),
+            # "Flag or note" holds private working notes: deliberately not published
             "link": link,
             "linkLabel": label,
         })
@@ -221,6 +221,16 @@ def load_content(wb, linkify):
     return text, methods, scope, matrix, tree, finder
 
 
+def load_column_help(wb):
+    if "Column help" not in wb.sheetnames:
+        return {}
+    out = {}
+    for r in rows(wb["Column help"])[1:]:
+        if len(r) >= 2 and r[0] and r[1]:
+            out[r[0]] = {"what": r[1], "why": r[2] if len(r) > 2 else ""}
+    return out
+
+
 def load_explainer(wb, linkify):
     """Method family tree, the step-by-step ladder and the side tracks."""
     out = {"families": [], "ladder": [], "side": []}
@@ -298,6 +308,7 @@ def main():
         "tree": tree,
         "finder": finder,
         "explainer": load_explainer(ct, linkify),
+        "columnHelp": load_column_help(ct),
         "evidenceMap": load_evidence_map(ev, linkify),
         "strengths": load_strengths(ev, linkify),
         "references": refs,
