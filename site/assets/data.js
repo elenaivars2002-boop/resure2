@@ -1511,45 +1511,21 @@ window.SITE_DATA = {
   ]
  },
  "columnHelp": {
-  "Simple, low data need": {
-   "what": "Whether the method can be applied quickly, with data that are easy to get.",
-   "why": "Useful for a first estimate or when time and data are limited."
-  },
-  "Links between sectors": {
-   "what": "Whether the method follows how a loss in one industry spreads to the industries that supply it and the industries that buy from it.",
-   "why": "Most indirect losses happen in firms that were never flooded themselves, but depend on one that was."
-  },
-  "Links between regions": {
-   "what": "Whether the method follows losses across regions and countries through trade.",
-   "why": "A port city's disaster can cause losses far away; without regional links these stay invisible."
-  },
   "Recovery over time": {
    "what": "Whether the method shows how losses develop week by week or month by month after the event, until the economy has recovered, instead of giving one total.",
    "why": "The total indirect loss depends strongly on how long recovery takes, and policies (such as faster reconstruction) act on that timing."
   },
   "Prices and substitution": {
    "what": "Whether prices can change after the disaster, and whether firms and households can switch to other suppliers or products.",
-   "why": "Switching to other suppliers reduces losses, so methods without it tend to overstate them; price rises pass costs on to other firms and households."
+   "why": "Switching to other suppliers reduces losses, so methods without it tend to overstate them."
   },
   "Capacity limits": {
    "what": "Whether the method knows that damaged firms, and the firms that would replace them, cannot produce more than their remaining capacity (bottlenecks).",
-   "why": "Without limits, a model assumes lost production can be made up elsewhere at once, which tends to understate losses after large events."
+   "why": "Without limits, a model assumes that lost production can be compensated elsewhere, which tends to understate losses after large events."
   },
   "Detailed hazard link (e.g. flood maps)": {
    "what": "Whether the method can use detailed hazard information directly, such as flood maps showing which buildings are under water and how deep, instead of one damage figure for the whole area.",
    "why": "Links losses to specific places, so adaptation measures (dikes, green infrastructure) can be compared location by location."
-  },
-  "Easy to explain": {
-   "what": "How easily non-specialists can follow how the method works and why the results come out as they do.",
-   "why": "Results that decision makers cannot follow are less likely to be trusted or used."
-  },
-  "Data needed": {
-   "what": "The main data the method requires.",
-   "why": ""
-  },
-  "Data effort": {
-   "what": "How much work it takes to collect and prepare that data: from low (public tables, days) to high (several datasets or models, months).",
-   "why": "Often decides in practice which method is feasible within a project."
   }
  },
  "evidenceMap": {

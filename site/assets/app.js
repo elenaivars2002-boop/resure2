@@ -533,8 +533,7 @@
     const body = h("tbody");
     st.rows.forEach((r) => {
       body.append(h("tr", {}, h("th", {}, methodButton(r.method, methodIdFor(r.method))),
-        r.cells.map((c) => h("td", {}, c.rating ? [h("span", { class: `rating rt-${c.rating.split(" ")[0]}` }, c.rating),
-          c.why && c.why.length ? h("span", { class: "why" }, richText(c.why)) : null] : richText(c.why)))));
+        r.cells.map((c) => h("td", {}, c.rating ? h("span", { class: `rating rt-${c.rating.split(" ")[0]}` }, c.rating) : richText(c.why)))));
     });
     t.append(body);
   })();
