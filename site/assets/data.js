@@ -1451,7 +1451,7 @@ window.SITE_DATA = {
     "method": "price",
     "adds": "Prices instead of quantities",
     "diff": "Asks how much things cost, not how much is produced.",
-    "example": "There is less supply; every business using the product will also get affected with the higher cost."
+    "example": "There is less supply; every business using the product will also get affected by the higher cost."
    },
    {
     "step": 5,
