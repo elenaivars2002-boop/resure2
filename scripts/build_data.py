@@ -291,6 +291,7 @@ def main():
 
     data = {
         "text": text,
+        "textRich": {k: linkify(v) for k, v in text.items() if any(p.get("ref") for p in linkify(v))},
         "methods": methods,
         "scope": scope,
         "matrix": matrix,

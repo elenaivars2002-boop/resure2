@@ -12,13 +12,83 @@ window.SITE_DATA = {
   "matrix_caption": "CGE and the supply-side model reach slow hazards through a productivity or input-supply shock. Heat and drought are less documented in my library than floods.",
   "footer": "ReSURE2 PhD project · Institute of Environmental Sciences (CML), Leiden University",
   "methods_title": "What are indirect losses, and how can we estimate them?",
-  "methods_intro": "When a flood, storm, heatwave or drought hits a city, it first causes direct damage: flooded buildings, broken machines, lost stock. Indirect losses come after and further away: a closed factory stops buying from its suppliers, its customers run short, workers lose income, prices rise, and the effects can travel to other regions and countries. Indirect losses are harder to measure, because they depend on how the economy is linked together. The methods below are different ways of tracing those links, from a simple rule of thumb to detailed models of the whole economy.",
+  "methods_intro": "When a flood, storm, heatwave or drought hits a city, it first causes direct damage: the physical destruction of buildings, infrastructure and stock in the area that is hit. Indirect losses are everything that follows from that damage, further away in space or later in time (Thieken 2008). A closed factory stops buying from its suppliers, and its customers run short of the goods it made. These shocks travel along supply chains from industry to industry (Inoue & Todo 2019). Workers who cannot reach their jobs lose income and output (Schulte in den Baeumen 2015), and losses keep adding up until production capacity is rebuilt (Hallegatte 2008). Through trade, a local event can propagate to other regions and countries (Willner 2018; Middelanis 2021). Indirect losses are harder to measure than direct damage because they cannot be observed directly. They depend on how the economy is linked together and how quickly it adapts, and different models of the same event can give quite different results (Avelino 2019; Koks, Carrera 2016; Bachner 2022). The methods below are different ways of tracing those links, from a simple rule of thumb to detailed models of the whole economy.",
   "families_title": "Methods for estimating indirect losses: what each one does",
   "families_caption": "Draft for stakeholder discussion. A more complex method is not automatically better: the right choice depends on the question, the data and the scale. Click a method for more detail.",
   "ladder_title": "How the methods differ: one example, step by step",
   "ladder_example": "Example: a river flood closes a food factory next to the port for two weeks. The direct damage is €10 million.",
   "ladder_caption": "Each step keeps everything from the step before and adds one new idea. Three further approaches do not fit on the ladder; they add something different.",
   "side_title": "Three approaches that add something different"
+ },
+ "textRich": {
+  "methods_intro": [
+   {
+    "t": "When a flood, storm, heatwave or drought hits a city, it first causes direct damage: the physical destruction of buildings, infrastructure and stock in the area that is hit. Indirect losses are everything that follows from that damage, further away in space or later in time ("
+   },
+   {
+    "t": "Thieken 2008",
+    "ref": "R55"
+   },
+   {
+    "t": "). A closed factory stops buying from its suppliers, and its customers run short of the goods it made. These shocks travel along supply chains from industry to industry ("
+   },
+   {
+    "t": "Inoue & Todo 2019",
+    "ref": "R17"
+   },
+   {
+    "t": "). Workers who cannot reach their jobs lose income and output ("
+   },
+   {
+    "t": "Schulte in den Baeumen 2015",
+    "ref": "R49"
+   },
+   {
+    "t": "), and losses keep adding up until production capacity is rebuilt ("
+   },
+   {
+    "t": "Hallegatte 2008",
+    "ref": "R13"
+   },
+   {
+    "t": "). Through trade, a local event can propagate to other regions and countries ("
+   },
+   {
+    "t": "Willner 2018",
+    "ref": "R64"
+   },
+   {
+    "t": "; "
+   },
+   {
+    "t": "Middelanis 2021",
+    "ref": "R41"
+   },
+   {
+    "t": "). Indirect losses are harder to measure than direct damage because they cannot be observed directly. They depend on how the economy is linked together and how quickly it adapts, and different models of the same event can give quite different results ("
+   },
+   {
+    "t": "Avelino 2019",
+    "ref": "R01"
+   },
+   {
+    "t": "; "
+   },
+   {
+    "t": "Koks, Carrera 2016",
+    "ref": "R30"
+   },
+   {
+    "t": "; "
+   },
+   {
+    "t": "Bachner 2022",
+    "ref": "R02"
+   },
+   {
+    "t": "). The methods below are different ways of tracing those links, from a simple rule of thumb to detailed models of the whole economy."
+   }
+  ]
  },
  "methods": [
   {

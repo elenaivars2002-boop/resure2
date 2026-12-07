@@ -37,7 +37,12 @@
 
   /* ---------- text ---------- */
   const T = D.text || {};
-  const setText = (id, key) => { const el = document.getElementById(id); if (el) el.textContent = T[key] || ""; };
+  const setText = (id, key) => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    const rich = (D.textRich || {})[key];
+    if (rich) el.replaceChildren(richText(rich)); else el.textContent = T[key] || "";
+  };
   [["site-title", "site_title"], ["site-subtitle", "site_subtitle"], ["status-note", "status_note"], ["intro", "intro"],
    ["scope-title", "scope_title"], ["scope-caption", "scope_caption"], ["tree-title", "tree_title"], ["tree-caption", "tree_caption"],
    ["matrix-title", "matrix_title"], ["matrix-caption", "matrix_caption"], ["footer", "footer"],

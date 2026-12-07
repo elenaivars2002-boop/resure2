@@ -320,3 +320,4 @@ button.fnode:hover { box-shadow: 3px 3px 0 var(--ink); }
   .ladder li { grid-template-columns: 40px minmax(0, 1fr); }
   .ladder .ld, .ladder .lx { grid-column: 2; }
 }
+.intro .cite { font-weight: 400; }
