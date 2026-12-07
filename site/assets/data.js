@@ -4904,6 +4904,10 @@ window.SITE_DATA = {
   {
    "ref": "Guan et al. 2020 (COVID-19 control measures)",
    "why": "Pandemic, not a climate hazard. Only useful as a methodological precedent (enhanced ARIO with weekly steps and input substitutability). Cite in the methods text if needed, not in the evidence map."
+  },
+  {
+   "ref": "McCann 2011 (international business and economic geography)",
+   "why": "No hazard, no loss estimate and no model: a conceptual paper on where multinationals locate. Useful only as background for why time and distance costs make supply-chain disruptions costly (just-in-time, high-value goods, global-city hubs). Cite in the introduction if needed, not in the evidence map. DOI 10.1093/jeg/lbq035."
   }
  ]
 };
