@@ -1451,7 +1451,7 @@ window.SITE_DATA = {
     "method": "price",
     "adds": "Prices instead of quantities",
     "diff": "Asks how much things cost, not how much is produced.",
-    "example": "The product becomes scarcer and dearer; the higher cost is passed on to every business that uses it."
+    "example": "There is less supply; every business using the product will also get affected with the higher cost."
    },
    {
     "step": 5,
@@ -1459,7 +1459,7 @@ window.SITE_DATA = {
     "method": "static",
     "adds": "Regions and countries",
     "diff": "The same logic, but the economy is split by place.",
-    "example": "Suppliers in other provinces and countries also lose; the model shows where the losses land."
+    "example": "Suppliers in other provinces and countries also lose; the model shows where the disruptions happen."
    },
    {
     "step": 6,
