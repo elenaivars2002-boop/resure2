@@ -4487,15 +4487,15 @@ window.SITE_DATA = {
   {
    "id": "R34",
    "cite": "Kuyer & Gottlieb 2025",
-   "full": "Kuyer, J., & Gottlieb, I. (2025). Indirect climate risk in financial analysis.",
+   "full": "Kuyer, J., & Gottlieb, I. (2025). Indirect climate risk in financial analysis. https://www.oxfordeconomics.com/resource/indirect-climate-risk-in-financial-analysis/",
    "year": "2025",
    "hazard": "Climate hazards (weather shocks via suppliers)",
    "model": "Output-weighted MRIO-style upstream risk scoring",
    "scale": "Global",
    "family": "Static IO / MRIO",
    "source": "White paper (grey literature)",
-   "link": "https://scholar.google.com/scholar?q=Kuyer%2C%20J.%2C%20%26%20Gottlieb%2C%20I.%20%282025%29.%20Indirect%20climate%20risk%20in%20financial%20analysis.",
-   "linkLabel": "Search"
+   "link": "https://www.oxfordeconomics.com/resource/indirect-climate-risk-in-financial-analysis/",
+   "linkLabel": "Report page"
   },
   {
    "id": "R35",
@@ -4851,15 +4851,15 @@ window.SITE_DATA = {
   {
    "id": "R62",
    "cite": "Van Marle 2026",
-   "full": "Van Marle, M., Meijer, L., Van den Brink, P., & Leentvaar, E. (2026). Klimaatdreigingen, bijbehorende cascade-effecten en gevolgen voor crisisrespons. Deltares, TNO, NIPV.",
+   "full": "Van Marle, M., Meijer, L., Van den Brink, P., & Leentvaar, E. (2026). Klimaatdreigingen, bijbehorende cascade-effecten en gevolgen voor crisisrespons. Deltares, TNO, NIPV. https://www.deltares.nl/expertise/publicaties/klimaatdreigingen-bijbehorende-cascade-effecten-en-gevolgen-voor-crisisrespons",
    "year": "2026",
    "hazard": "Heat, drought, flood, nature fires",
    "model": "Scenario-based, qualitative cascade analysis",
    "scale": "National (Netherlands)",
    "family": "Review / qualitative",
    "source": "Report",
-   "link": "https://scholar.google.com/scholar?q=Van%20Marle%2C%20M.%2C%20Meijer%2C%20L.%2C%20Van%20den%20Brink%2C%20P.%2C%20%26%20Leentvaar%2C%20E.%20%282026%29.%20Klimaatdreigingen%2C%20bijbehorende%20cascade-effecten%20en%20gevolgen%20voor%20crisisrespons.%20Deltares%2C%20TNO%2C%20NIPV.",
-   "linkLabel": "Search"
+   "link": "https://www.deltares.nl/expertise/publicaties/klimaatdreigingen-bijbehorende-cascade-effecten-en-gevolgen-voor-crisisrespons",
+   "linkLabel": "Report page"
   },
   {
    "id": "R63",
