@@ -27,42 +27,42 @@ window.SITE_DATA = {
    },
    {
     "t": "Thieken 2008",
-    "ref": "R55"
+    "ref": "R61"
    },
    {
     "t": "). A closed factory stops buying from its suppliers, and its customers run short of the goods it made. These shocks travel along supply chains from industry to industry ("
    },
    {
     "t": "Inoue & Todo 2019",
-    "ref": "R17"
+    "ref": "R19"
    },
    {
     "t": "). Workers who cannot reach their jobs lose income and output ("
    },
    {
     "t": "Schulte in den Baeumen 2015",
-    "ref": "R49"
+    "ref": "R54"
    },
    {
     "t": "), and losses keep adding up until production capacity is rebuilt ("
    },
    {
     "t": "Hallegatte 2008",
-    "ref": "R13"
+    "ref": "R14"
    },
    {
     "t": "). Through trade, a local event can propagate to other regions and countries ("
    },
    {
     "t": "Willner 2018",
-    "ref": "R64"
+    "ref": "R70"
    },
    {
     "t": "; "
    },
    {
     "t": "Middelanis 2021",
-    "ref": "R41"
+    "ref": "R44"
    },
    {
     "t": "). Indirect losses are harder to measure than direct damage because they cannot be observed directly. They depend on how the economy is linked together and how quickly it adapts, and different models of the same event can give quite different results ("
@@ -76,7 +76,7 @@ window.SITE_DATA = {
    },
    {
     "t": "Koks, Carrera 2016",
-    "ref": "R30"
+    "ref": "R32"
    },
    {
     "t": "; "
@@ -104,7 +104,7 @@ window.SITE_DATA = {
    "example": [
     {
      "t": "Thieken 2008",
-     "ref": "R55"
+     "ref": "R61"
     }
    ],
    "fit": "all"
@@ -125,21 +125,21 @@ window.SITE_DATA = {
    "example": [
     {
      "t": "Schulte in den Baeumen 2015",
-     "ref": "R49"
+     "ref": "R54"
     },
     {
      "t": "; "
     },
     {
      "t": "Wang 2025",
-     "ref": "R63"
+     "ref": "R69"
     },
     {
      "t": "; "
     },
     {
      "t": "Liu 2024",
-     "ref": "R38"
+     "ref": "R41"
     }
    ],
    "fit": "all"
@@ -177,14 +177,14 @@ window.SITE_DATA = {
    "example": [
     {
      "t": "Sieg 2019",
-     "ref": "R50"
+     "ref": "R55"
     },
     {
      "t": "; "
     },
     {
      "t": "Jiang 2023",
-     "ref": "R20"
+     "ref": "R22"
     }
    ],
    "fit": "slow"
@@ -203,21 +203,21 @@ window.SITE_DATA = {
    "example": [
     {
      "t": "Koks 2015",
-     "ref": "R28"
+     "ref": "R30"
     },
     {
      "t": "; "
     },
     {
      "t": "Mendoza-Tinoco 2020",
-     "ref": "R40"
+     "ref": "R43"
     },
     {
      "t": "; "
     },
     {
      "t": "Jonkman 2008",
-     "ref": "R22"
+     "ref": "R24"
     }
    ],
    "fit": "flood"
@@ -235,21 +235,21 @@ window.SITE_DATA = {
    "example": [
     {
      "t": "Hallegatte 2008",
-     "ref": "R13"
+     "ref": "R14"
     },
     {
      "t": "; "
     },
     {
      "t": "Koks 2015",
-     "ref": "R28"
+     "ref": "R30"
     },
     {
      "t": "; "
     },
     {
      "t": "Fang 2026",
-     "ref": "R10"
+     "ref": "R11"
     }
    ],
    "fit": "sudden"
@@ -267,14 +267,14 @@ window.SITE_DATA = {
    "example": [
     {
      "t": "Koks & Thissen 2016",
-     "ref": "R27"
+     "ref": "R29"
     },
     {
      "t": "; "
     },
     {
      "t": "Koks 2019",
-     "ref": "R29"
+     "ref": "R31"
     }
    ],
    "fit": "sudden"
@@ -298,14 +298,14 @@ window.SITE_DATA = {
     },
     {
      "t": "Sun 2024",
-     "ref": "R51"
+     "ref": "R56"
     },
     {
      "t": "; "
     },
     {
      "t": "Tan 2019",
-     "ref": "R53"
+     "ref": "R59"
     }
    ],
    "fit": "all"
@@ -324,7 +324,7 @@ window.SITE_DATA = {
    "example": [
     {
      "t": "Otto 2017",
-     "ref": "R45"
+     "ref": "R49"
     },
     {
      "t": "; "
@@ -338,7 +338,7 @@ window.SITE_DATA = {
     },
     {
      "t": "Middelanis 2021",
-     "ref": "R41"
+     "ref": "R44"
     }
    ],
    "fit": "all"
@@ -1546,7 +1546,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Koks 2015",
-        "ref": "R28"
+        "ref": "R30"
        },
        {
         "t": " (flood)"
@@ -1555,7 +1555,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Fang 2026",
-        "ref": "R10"
+        "ref": "R11"
        },
        {
         "t": " (flood)"
@@ -1575,7 +1575,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Sieg 2019",
-        "ref": "R50"
+        "ref": "R55"
        },
        {
         "t": " (flood)"
@@ -1584,7 +1584,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Scawthorn 2006",
-        "ref": "R48"
+        "ref": "R53"
        },
        {
         "t": " ("
@@ -1599,7 +1599,7 @@ window.SITE_DATA = {
       [
        {
         "t": "HAZUS",
-        "ref": "R15"
+        "ref": "R16"
        },
        {
         "t": " (FEMA 2025, flood)"
@@ -1610,7 +1610,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Taguchi 2022",
-        "ref": "R52"
+        "ref": "R58"
        },
        {
         "t": " (flood, business interruption only)"
@@ -1621,7 +1621,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Zhou 2023",
-        "ref": "R69"
+        "ref": "R75"
        },
        {
         "t": " (review)"
@@ -1638,7 +1638,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Liu 2024",
-        "ref": "R38"
+        "ref": "R41"
        },
        {
         "t": " (waterlogging, with MRIO spillovers)"
@@ -1647,7 +1647,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Tan 2019",
-        "ref": "R53"
+        "ref": "R59"
        },
        {
         "t": " (rainstorm, compared with CGE)"
@@ -1658,7 +1658,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Schulte in den Baeumen 2015",
-        "ref": "R49"
+        "ref": "R54"
        },
        {
         "t": " (flood)"
@@ -1667,7 +1667,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Liu 2024",
-        "ref": "R38"
+        "ref": "R41"
        },
        {
         "t": " (waterlogging)"
@@ -1676,7 +1676,7 @@ window.SITE_DATA = {
       [
        {
         "t": "HAZUS",
-        "ref": "R15"
+        "ref": "R16"
        },
        {
         "t": " (FEMA 2025, indirect module)"
@@ -1685,7 +1685,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Lenzen 2019",
-        "ref": "R34"
+        "ref": "R36"
        },
        {
         "t": " (cyclone)"
@@ -1703,7 +1703,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Lyu 2023",
-        "ref": "R39"
+        "ref": "R42"
        },
        {
         "t": " (flood, Jiangxi, with MRIO spillovers)"
@@ -1712,7 +1712,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Yang 2025",
-        "ref": "R66"
+        "ref": "R72"
        },
        {
         "t": " (flood, Nakdong basin)"
@@ -1730,7 +1730,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Jiang 2023",
-        "ref": "R20"
+        "ref": "R22"
        },
        {
         "t": " (flood, Hubei)"
@@ -1741,7 +1741,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Wang 2025",
-        "ref": "R63"
+        "ref": "R69"
        },
        {
         "t": " (drought, flood, storm)"
@@ -1750,7 +1750,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Kuyer & Gottlieb 2025",
-        "ref": "R32"
+        "ref": "R34"
        },
        {
         "t": " (white paper)"
@@ -1768,7 +1768,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Li & Lenzen 2025",
-        "ref": "R35"
+        "ref": "R37"
        },
        {
         "t": " (preprint, heat, floods)"
@@ -1779,7 +1779,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Jin 2020",
-        "ref": "R21"
+        "ref": "R23"
        },
        {
         "t": " (storm surge, static vs dynamic, provincial, Guangdong)"
@@ -1797,7 +1797,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Sieg 2019",
-        "ref": "R50"
+        "ref": "R55"
        },
        {
         "t": " (flood)"
@@ -1806,7 +1806,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Jiang 2023",
-        "ref": "R20"
+        "ref": "R22"
        },
        {
         "t": " (supply-side output constraints)"
@@ -1825,7 +1825,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Koks 2015",
-        "ref": "R28"
+        "ref": "R30"
        },
        {
         "t": " (flood)"
@@ -1834,7 +1834,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Hallegatte 2010",
-        "ref": "R14"
+        "ref": "R15"
        },
        {
         "t": " (storm surge)"
@@ -1843,7 +1843,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Fang 2026",
-        "ref": "R10"
+        "ref": "R11"
        },
        {
         "t": " (flood)"
@@ -1852,7 +1852,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Li 2013",
-        "ref": "R36"
+        "ref": "R38"
        },
        {
         "t": " (flood, London scenario)"
@@ -1861,7 +1861,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Zhuang 2024",
-        "ref": "R70"
+        "ref": "R76"
        },
        {
         "t": " (urban flood, Wuhan)"
@@ -1872,7 +1872,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Hallegatte 2008",
-        "ref": "R13"
+        "ref": "R14"
        },
        {
         "t": " (hurricane)"
@@ -1881,7 +1881,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Jenkins 2013",
-        "ref": "R19"
+        "ref": "R21"
        },
        {
         "t": " (drought)"
@@ -1890,7 +1890,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Fang 2026",
-        "ref": "R10"
+        "ref": "R11"
        },
        {
         "t": " (national ripples)"
@@ -1899,7 +1899,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Mendoza-Tinoco 2020",
-        "ref": "R40"
+        "ref": "R43"
        },
        {
         "t": " (flood)"
@@ -1908,7 +1908,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Juhel 2024",
-        "ref": "R23"
+        "ref": "R25"
        },
        {
         "t": " (flood, Germany 2021, local disaster in a multi-regional model)"
@@ -1917,7 +1917,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Liu 2019",
-        "ref": "R37"
+        "ref": "R40"
        },
        {
         "t": " (sea ice, Liaoning)"
@@ -1926,7 +1926,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Jin 2020",
-        "ref": "R21"
+        "ref": "R23"
        },
        {
         "t": " (storm surge, Guangdong)"
@@ -1937,7 +1937,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Sun 2024",
-        "ref": "R51"
+        "ref": "R56"
        },
        {
         "t": " (heat)"
@@ -1946,10 +1946,35 @@ window.SITE_DATA = {
       [
        {
         "t": "Vismara 2026",
-        "ref": "R62"
+        "ref": "R68"
        },
        {
         "t": " (climate physical risks)"
+       }
+      ],
+      [
+       {
+        "t": "Fahr 2024",
+        "ref": "R10"
+       },
+       {
+        "t": " (climate physical risks, working paper version of "
+       },
+       {
+        "t": "Vismara 2026",
+        "ref": "R68"
+       },
+       {
+        "t": ")"
+       }
+      ],
+      [
+       {
+        "t": "Hu",
+        "ref": "R18"
+       },
+       {
+        "t": " (World Bank) (flood + pandemic + export restrictions, methodological construct)"
        }
       ]
      ],
@@ -1957,7 +1982,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Juhel 2025",
-        "ref": "R24"
+        "ref": "R26"
        },
        {
         "t": " (thesis, local case + global scope)"
@@ -1974,7 +1999,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Koks & Thissen 2016",
-        "ref": "R27"
+        "ref": "R29"
        },
        {
         "t": " (flood, Port of Rotterdam)"
@@ -1985,7 +2010,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Koks & Thissen 2016",
-        "ref": "R27"
+        "ref": "R29"
        },
        {
         "t": " (flood, EU-wide)"
@@ -1994,7 +2019,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Garcia-Hernandez & Brouwer 2020",
-        "ref": "R12"
+        "ref": "R13"
        },
        {
         "t": " (water supply)"
@@ -2003,7 +2028,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Koks 2019",
-        "ref": "R29"
+        "ref": "R31"
        },
        {
         "t": " (flood, EU)"
@@ -2012,7 +2037,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Oosterhaven & Tobben 2017",
-        "ref": "R44"
+        "ref": "R48"
        },
        {
         "t": " (flood, Germany, nonlinear programming)"
@@ -2031,7 +2056,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Tan 2019",
-        "ref": "R53"
+        "ref": "R59"
        },
        {
         "t": " (rainstorm, Beijing)"
@@ -2060,7 +2085,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Parent 2023",
-        "ref": "R46"
+        "ref": "R51"
        },
        {
         "t": " (flood, county)"
@@ -2069,7 +2094,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Gao 2020",
-        "ref": "R11"
+        "ref": "R12"
        },
        {
         "t": " (typhoon-flood, Guangdong)"
@@ -2078,7 +2103,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Zhang 2021",
-        "ref": "R68"
+        "ref": "R74"
        },
        {
         "t": " (extreme climate events, China)"
@@ -2087,7 +2112,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Tanoue 2020",
-        "ref": "R54"
+        "ref": "R60"
        },
        {
         "t": " (flood, Thailand)"
@@ -2096,7 +2121,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Yang 2023",
-        "ref": "R65"
+        "ref": "R71"
        },
        {
         "t": " (flood, Hubei, traffic disruption)"
@@ -2105,7 +2130,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Knittel 2024",
-        "ref": "R26"
+        "ref": "R28"
        },
        {
         "t": " (flood, Europe, insurance)"
@@ -2114,10 +2139,24 @@ window.SITE_DATA = {
       [
        {
         "t": "Koks, Carrera 2016",
-        "ref": "R30"
+        "ref": "R32"
        },
        {
         "t": " (Po basin, compared with ARIO and MRIA)"
+       }
+      ],
+      [
+       {
+        "t": "Szewczyk 2020",
+        "ref": "R57"
+       },
+       {
+        "t": " (river and coastal floods, drought, windstorm, heat mortality"
+       }
+      ],
+      [
+       {
+        "t": "EU regions)"
        }
       ]
      ],
@@ -2125,7 +2164,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Sun 2024",
-        "ref": "R51"
+        "ref": "R56"
        },
        {
         "t": " (heat, hybrid ARIO-CGE)"
@@ -2134,7 +2173,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Wang 2025",
-        "ref": "R63"
+        "ref": "R69"
        },
        {
         "t": " (recommended, not applied)"
@@ -2152,7 +2191,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Koks 2015",
-        "ref": "R28"
+        "ref": "R30"
        },
        {
         "t": " (flood)"
@@ -2161,7 +2200,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Liu 2024",
-        "ref": "R38"
+        "ref": "R41"
        },
        {
         "t": " (waterlogging)"
@@ -2172,7 +2211,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Jonkman 2008",
-        "ref": "R22"
+        "ref": "R24"
        },
        {
         "t": " (flood, Netherlands)"
@@ -2181,7 +2220,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Mendoza-Tinoco 2020",
-        "ref": "R40"
+        "ref": "R43"
        },
        {
         "t": " (flood, 23 regions)"
@@ -2190,7 +2229,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Zeng 2019",
-        "ref": "R67"
+        "ref": "R73"
        },
        {
         "t": " (flood, regional economy, hypothetical)"
@@ -2208,7 +2247,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Thieken 2008",
-        "ref": "R55"
+        "ref": "R61"
        },
        {
         "t": " (flood, property level)"
@@ -2230,7 +2269,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Kashiwagi 2021",
-        "ref": "R25"
+        "ref": "R27"
        },
        {
         "t": " (hurricane, US firms)"
@@ -2241,10 +2280,24 @@ window.SITE_DATA = {
       [
        {
         "t": "Kunze 2021",
-        "ref": "R31"
+        "ref": "R33"
        },
        {
         "t": " (cyclones)"
+       }
+      ],
+      [
+       {
+        "t": "NGFS 2026",
+        "ref": "R46"
+       },
+       {
+        "t": " (heatwaves, drought, floods, cyclones"
+       }
+      ],
+      [
+       {
+        "t": "NiGEM macro model, slide deck)"
        }
       ]
      ],
@@ -2269,7 +2322,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Inoue & Todo 2019",
-        "ref": "R17"
+        "ref": "R19"
        },
        {
         "t": " (artificial shocks, Japan)"
@@ -2278,7 +2331,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Li 2025",
-        "ref": "R71"
+        "ref": "R39"
        },
        {
         "t": " (water scarcity, China, network cascade on MRIO)"
@@ -2289,7 +2342,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Otto 2017",
-        "ref": "R45"
+        "ref": "R49"
        },
        {
         "t": " (climate extremes)"
@@ -2298,10 +2351,19 @@ window.SITE_DATA = {
       [
        {
         "t": "Willner 2018",
-        "ref": "R64"
+        "ref": "R70"
        },
        {
         "t": " (flood)"
+       }
+      ],
+      [
+       {
+        "t": "Papadopoulos 2026",
+        "ref": "R50"
+       },
+       {
+        "t": " (river floods, firm-level global network)"
        }
       ]
      ],
@@ -2309,7 +2371,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Middelanis 2021",
-        "ref": "R41"
+        "ref": "R44"
        },
        {
         "t": " (hurricane, local shock to global)"
@@ -2318,7 +2380,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Naqvi & Monasterolo 2021",
-        "ref": "R42"
+        "ref": "R45"
        },
        {
         "t": " (food shock)"
@@ -2337,7 +2399,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Verschuur 2022",
-        "ref": "R58"
+        "ref": "R64"
        },
        {
         "t": " criticality (no hazard modelled)"
@@ -2346,7 +2408,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Verschuur 2023",
-        "ref": "R61"
+        "ref": "R67"
        },
        {
         "t": " Nat Clim (climate-related downtime)"
@@ -2355,7 +2417,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Verschuur 2023",
-        "ref": "R60"
+        "ref": "R66"
        },
        {
         "t": " multi-hazard (1,340 ports)"
@@ -2366,7 +2428,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Verschuur 2020",
-        "ref": "R57"
+        "ref": "R63"
        },
        {
         "t": " (empirical, multi-scale)"
@@ -2375,7 +2437,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Verschuur 2022",
-        "ref": "R59"
+        "ref": "R65"
        },
        {
         "t": " framework (local, regional, global)"
@@ -2402,7 +2464,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Koks, Carrera 2016",
-        "ref": "R30"
+        "ref": "R32"
        },
        {
         "t": " (Po basin: ARIO, MRIA, CGE)"
@@ -2420,7 +2482,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Hochrainer 2022",
-        "ref": "R16"
+        "ref": "R17"
        },
        {
         "t": " (same project)"
@@ -2429,7 +2491,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Jin 2020",
-        "ref": "R21"
+        "ref": "R23"
        },
        {
         "t": " (static vs dynamic IO)"
@@ -2438,7 +2500,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Juhel 2024",
-        "ref": "R23"
+        "ref": "R25"
        },
        {
         "t": " (ARIO robustness)"
@@ -2450,7 +2512,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Juhel 2025",
-        "ref": "R24"
+        "ref": "R26"
        },
        {
         "t": " (thesis, uncertainty in propagation)"
@@ -2468,7 +2530,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Van Marle 2026",
-        "ref": "R56"
+        "ref": "R62"
        },
        {
         "t": " (heat, drought, flood, Netherlands)"
@@ -2477,7 +2539,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Niggli 2022",
-        "ref": "R43"
+        "ref": "R47"
        },
        {
         "t": " (concurrent heat and drought)"
@@ -2499,7 +2561,7 @@ window.SITE_DATA = {
       [
        {
         "t": "Lawrence 2020",
-        "ref": "R33"
+        "ref": "R35"
        }
       ],
       [
@@ -2559,9 +2621,9 @@ window.SITE_DATA = {
      0,
      5,
      7,
-     2,
+     4,
      1,
-     14
+     16
     ],
     [
      "Hybrid MRIA / IO with optimisation",
@@ -2576,10 +2638,10 @@ window.SITE_DATA = {
      "CGE",
      0,
      1,
-     9,
+     10,
      2,
      0,
-     12
+     13
     ],
     [
      "Flood footprint (hydrodynamic + IO)",
@@ -2604,18 +2666,18 @@ window.SITE_DATA = {
      0,
      0,
      1,
-     1,
+     2,
      0,
-     2
+     3
     ],
     [
      "Agent-based / network models",
      0,
      0,
      3,
+     3,
      2,
-     2,
-     7
+     8
     ],
     [
      "Port and transport network models",
@@ -2648,14 +2710,14 @@ window.SITE_DATA = {
      "Unique papers in column",
      1,
      8,
-     41,
-     14,
+     42,
+     18,
      9,
-     69
+     74
     ]
    ]
   },
-  "countsNote": "Counts are papers per cell. A paper at two scales is counted in each cell but once in row and column totals. Counts reflect the library, not the literature."
+  "countsNote": "Counts are papers per cell. A paper at two scales is counted in each cell but once in row and column totals. Counts reflect the library, not the literature. Updated 15 December 2026: R72-R76 added (Fahr 2024, Papadopoulos 2026, Hu World Bank, Szewczyk 2020, NGFS 2026); Fahr 2024 and Vismara 2026 are two versions of one research line."
  },
  "strengths": {
   "header": [
@@ -2691,7 +2753,7 @@ window.SITE_DATA = {
        },
        {
         "t": "Liu 2024",
-        "ref": "R38"
+        "ref": "R41"
        },
        {
         "t": ")"
@@ -2780,14 +2842,14 @@ window.SITE_DATA = {
       "why": [
        {
         "t": "Liu 2024",
-        "ref": "R38"
+        "ref": "R41"
        },
        {
         "t": "; "
        },
        {
         "t": "Koks 2015",
-        "ref": "R28"
+        "ref": "R30"
        }
       ]
      },
@@ -2807,7 +2869,7 @@ window.SITE_DATA = {
        },
        {
         "t": "Wang 2025",
-        "ref": "R63"
+        "ref": "R69"
        },
        {
         "t": ")"
@@ -2822,14 +2884,14 @@ window.SITE_DATA = {
        },
        {
         "t": "Koks 2015",
-        "ref": "R28"
+        "ref": "R30"
        },
        {
         "t": "; "
        },
        {
         "t": "Koks & Thissen 2016",
-        "ref": "R27"
+        "ref": "R29"
        },
        {
         "t": ")"
@@ -2844,14 +2906,14 @@ window.SITE_DATA = {
        },
        {
         "t": "Koks 2015",
-        "ref": "R28"
+        "ref": "R30"
        },
        {
         "t": "; "
        },
        {
         "t": "Koks & Thissen 2016",
-        "ref": "R27"
+        "ref": "R29"
        },
        {
         "t": ")"
@@ -2908,7 +2970,7 @@ window.SITE_DATA = {
       "why": [
        {
         "t": "Wang 2025",
-        "ref": "R63"
+        "ref": "R69"
        }
       ]
      },
@@ -2917,21 +2979,21 @@ window.SITE_DATA = {
       "why": [
        {
         "t": "Wang 2025",
-        "ref": "R63"
+        "ref": "R69"
        },
        {
         "t": "; "
        },
        {
         "t": "Schulte in den Baeumen 2015",
-        "ref": "R49"
+        "ref": "R54"
        },
        {
         "t": "; "
        },
        {
         "t": "Liu 2024",
-        "ref": "R38"
+        "ref": "R41"
        },
        {
         "t": " spillovers"
@@ -2946,7 +3008,7 @@ window.SITE_DATA = {
        },
        {
         "t": "Wang 2025",
-        "ref": "R63"
+        "ref": "R69"
        },
        {
         "t": ")"
@@ -2961,7 +3023,7 @@ window.SITE_DATA = {
        },
        {
         "t": "Koks & Thissen 2016",
-        "ref": "R27"
+        "ref": "R29"
        },
        {
         "t": ")"
@@ -2976,7 +3038,7 @@ window.SITE_DATA = {
        },
        {
         "t": "Koks & Thissen 2016",
-        "ref": "R27"
+        "ref": "R29"
        },
        {
         "t": ")"
@@ -3140,7 +3202,7 @@ window.SITE_DATA = {
       "why": [
        {
         "t": "Sieg 2019",
-        "ref": "R50"
+        "ref": "R55"
        }
       ]
      },
@@ -3184,7 +3246,7 @@ window.SITE_DATA = {
        },
        {
         "t": "Sieg 2019",
-        "ref": "R50"
+        "ref": "R55"
        },
        {
         "t": ")"
@@ -3233,14 +3295,14 @@ window.SITE_DATA = {
       "why": [
        {
         "t": "Koks 2015",
-        "ref": "R28"
+        "ref": "R30"
        },
        {
         "t": "; "
        },
        {
         "t": "Jonkman 2008",
-        "ref": "R22"
+        "ref": "R24"
        }
       ]
      },
@@ -3249,7 +3311,7 @@ window.SITE_DATA = {
       "why": [
        {
         "t": "Mendoza-Tinoco 2020",
-        "ref": "R40"
+        "ref": "R43"
        }
       ]
      },
@@ -3261,21 +3323,21 @@ window.SITE_DATA = {
        },
        {
         "t": "Koks 2015",
-        "ref": "R28"
+        "ref": "R30"
        },
        {
         "t": "; "
        },
        {
         "t": "Mendoza-Tinoco 2020",
-        "ref": "R40"
+        "ref": "R43"
        },
        {
         "t": "; "
        },
        {
         "t": "Zeng 2019",
-        "ref": "R67"
+        "ref": "R73"
        },
        {
         "t": ")"
@@ -3290,7 +3352,7 @@ window.SITE_DATA = {
        },
        {
         "t": "Mendoza-Tinoco 2020",
-        "ref": "R40"
+        "ref": "R43"
        },
        {
         "t": ")"
@@ -3305,7 +3367,7 @@ window.SITE_DATA = {
        },
        {
         "t": "Koks 2015",
-        "ref": "R28"
+        "ref": "R30"
        },
        {
         "t": ")"
@@ -3320,21 +3382,21 @@ window.SITE_DATA = {
        },
        {
         "t": "Koks 2015",
-        "ref": "R28"
+        "ref": "R30"
        },
        {
         "t": "; "
        },
        {
         "t": "Jonkman 2008",
-        "ref": "R22"
+        "ref": "R24"
        },
        {
         "t": "; "
        },
        {
         "t": "Liu 2024",
-        "ref": "R38"
+        "ref": "R41"
        },
        {
         "t": ")"
@@ -3383,14 +3445,14 @@ window.SITE_DATA = {
       "why": [
        {
         "t": "Hallegatte 2008",
-        "ref": "R13"
+        "ref": "R14"
        },
        {
         "t": "; "
        },
        {
         "t": "Fang 2026",
-        "ref": "R10"
+        "ref": "R11"
        }
       ]
      },
@@ -3399,14 +3461,14 @@ window.SITE_DATA = {
       "why": [
        {
         "t": "Fang 2026",
-        "ref": "R10"
+        "ref": "R11"
        },
        {
         "t": "; "
        },
        {
         "t": "Mendoza-Tinoco 2020",
-        "ref": "R40"
+        "ref": "R43"
        }
       ]
      },
@@ -3415,28 +3477,28 @@ window.SITE_DATA = {
       "why": [
        {
         "t": "Hallegatte 2008",
-        "ref": "R13"
+        "ref": "R14"
        },
        {
         "t": "; "
        },
        {
         "t": "Jenkins 2013",
-        "ref": "R19"
+        "ref": "R21"
        },
        {
         "t": "; "
        },
        {
         "t": "Fang 2026",
-        "ref": "R10"
+        "ref": "R11"
        },
        {
         "t": "; "
        },
        {
         "t": "Li 2013",
-        "ref": "R36"
+        "ref": "R38"
        }
       ]
      },
@@ -3448,7 +3510,7 @@ window.SITE_DATA = {
        },
        {
         "t": "Hallegatte 2008",
-        "ref": "R13"
+        "ref": "R14"
        },
        {
         "t": ")"
@@ -3463,14 +3525,14 @@ window.SITE_DATA = {
        },
        {
         "t": "Hallegatte 2008",
-        "ref": "R13"
+        "ref": "R14"
        },
        {
         "t": "; "
        },
        {
         "t": "Jenkins 2013",
-        "ref": "R19"
+        "ref": "R21"
        },
        {
         "t": ")"
@@ -3527,7 +3589,7 @@ window.SITE_DATA = {
       "why": [
        {
         "t": "Koks & Thissen 2016",
-        "ref": "R27"
+        "ref": "R29"
        }
       ]
      },
@@ -3539,7 +3601,7 @@ window.SITE_DATA = {
        },
        {
         "t": "Koks & Thissen 2016",
-        "ref": "R27"
+        "ref": "R29"
        },
        {
         "t": ")"
@@ -3562,7 +3624,7 @@ window.SITE_DATA = {
        },
        {
         "t": "Koks & Thissen 2016",
-        "ref": "R27"
+        "ref": "R29"
        },
        {
         "t": ")"
@@ -3577,14 +3639,14 @@ window.SITE_DATA = {
        },
        {
         "t": "Koks & Thissen 2016",
-        "ref": "R27"
+        "ref": "R29"
        },
        {
         "t": "; "
        },
        {
         "t": "Garcia-Hernandez & Brouwer 2020",
-        "ref": "R12"
+        "ref": "R13"
        },
        {
         "t": ")"
@@ -3657,7 +3719,7 @@ window.SITE_DATA = {
        },
        {
         "t": "Sun 2024",
-        "ref": "R51"
+        "ref": "R56"
        },
        {
         "t": "; "
@@ -3688,14 +3750,14 @@ window.SITE_DATA = {
        },
        {
         "t": "Wang 2025",
-        "ref": "R63"
+        "ref": "R69"
        },
        {
         "t": "; "
        },
        {
         "t": "Koks & Thissen 2016",
-        "ref": "R27"
+        "ref": "R29"
        }
       ]
      },
@@ -3759,7 +3821,7 @@ window.SITE_DATA = {
        },
        {
         "t": "Inoue & Todo 2019",
-        "ref": "R17"
+        "ref": "R19"
        },
        {
         "t": ")"
@@ -3771,14 +3833,14 @@ window.SITE_DATA = {
       "why": [
        {
         "t": "Otto 2017",
-        "ref": "R45"
+        "ref": "R49"
        },
        {
         "t": "; "
        },
        {
         "t": "Middelanis 2021",
-        "ref": "R41"
+        "ref": "R44"
        }
       ]
      },
@@ -3787,14 +3849,14 @@ window.SITE_DATA = {
       "why": [
        {
         "t": "Otto 2017",
-        "ref": "R45"
+        "ref": "R49"
        },
        {
         "t": "; "
        },
        {
         "t": "Willner 2018",
-        "ref": "R64"
+        "ref": "R70"
        }
       ]
      },
@@ -3806,7 +3868,7 @@ window.SITE_DATA = {
        },
        {
         "t": "Otto 2017",
-        "ref": "R45"
+        "ref": "R49"
        },
        {
         "t": ")"
@@ -3821,7 +3883,7 @@ window.SITE_DATA = {
        },
        {
         "t": "Otto 2017",
-        "ref": "R45"
+        "ref": "R49"
        },
        {
         "t": ")"
@@ -3836,7 +3898,7 @@ window.SITE_DATA = {
        },
        {
         "t": "Otto 2017",
-        "ref": "R45"
+        "ref": "R49"
        },
        {
         "t": "); no capacity source checked"
@@ -3851,7 +3913,7 @@ window.SITE_DATA = {
        },
        {
         "t": "Willner 2018",
-        "ref": "R64"
+        "ref": "R70"
        },
        {
         "t": ")"
@@ -3903,7 +3965,7 @@ window.SITE_DATA = {
        },
        {
         "t": "Kunze 2021",
-        "ref": "R31"
+        "ref": "R33"
        },
        {
         "t": ")"
@@ -3918,7 +3980,7 @@ window.SITE_DATA = {
        },
        {
         "t": "Kashiwagi 2021",
-        "ref": "R25"
+        "ref": "R27"
        },
        {
         "t": ")"
@@ -3957,7 +4019,7 @@ window.SITE_DATA = {
        },
        {
         "t": "Kunze 2021",
-        "ref": "R31"
+        "ref": "R33"
        },
        {
         "t": ")"
@@ -4112,6 +4174,19 @@ window.SITE_DATA = {
   },
   {
    "id": "R10",
+   "cite": "Fahr 2024",
+   "full": "Fahr, S., Senner, R., & Vismara, A. (2024). The globalization of climate change: amplification of climate-related physical risks through input-output linkages. ECB Working Paper No 2942, European Central Bank. https://econpapers.repec.org/RePEc:ecb:ecbwps:20242942",
+   "year": "2024",
+   "hazard": "Climate physical risks (country GDP-at-risk, RCP 8.5, 2050); no specific hazard named on the ECB page",
+   "model": "Global input-output model (OECD ICIO tables) shocked with direct GDP-at-risk losses; bottom-up market allocation with input-sourcing reallocation",
+   "scale": "Global (euro area focus)",
+   "family": "ARIO / dynamic IO",
+   "source": "Working paper",
+   "link": "https://econpapers.repec.org/RePEc:ecb:ecbwps:20242942",
+   "linkLabel": "Working paper"
+  },
+  {
+   "id": "R11",
    "cite": "Fang 2026",
    "full": "Fang, D., et al. (2026). Stress-testing the cascading economic impacts of urban flooding across 306 Chinese cities. Nature Cities, 3(1), 89-101.",
    "year": "2026",
@@ -4124,7 +4199,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R11",
+   "id": "R12",
    "cite": "Gao 2020",
    "full": "Gao, Z., Geddes, R. R., & Ma, T. (2020). Direct and indirect economic losses using typhoon-flood disaster analysis: An application to Guangdong Province, China. Sustainability, 12(21), 8980.",
    "year": "2020",
@@ -4137,7 +4212,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R12",
+   "id": "R13",
    "cite": "Garcia-Hernandez & Brouwer 2020",
    "full": "Garcia-Hernandez, J. A., & Brouwer, R. (2020). A multiregional input-output optimization model to assess impacts of water supply disruptions under climate change on the Great Lakes economy. Economic Systems Research, 33(4), 509-535.",
    "year": "2020",
@@ -4150,7 +4225,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R13",
+   "id": "R14",
    "cite": "Hallegatte 2008",
    "full": "Hallegatte, S. (2008). An adaptive regional input-output model and its application to the assessment of the economic cost of Katrina. Risk Analysis, 28(3), 779-799.",
    "year": "2008",
@@ -4163,7 +4238,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R14",
+   "id": "R15",
    "cite": "Hallegatte 2010",
    "full": "Hallegatte, S., et al. (2010). Assessing climate change impacts, sea level rise and storm surge risk in port cities: a case study on Copenhagen. Climatic Change, 104(1), 113-137.",
    "year": "2010",
@@ -4176,7 +4251,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R15",
+   "id": "R16",
    "cite": "HAZUS (FEMA 2025)",
    "full": "[Authors missing] (2025). Hazus Flood Model Technical Manual. FEMA.",
    "year": "2025",
@@ -4189,7 +4264,7 @@ window.SITE_DATA = {
    "linkLabel": "Search"
   },
   {
-   "id": "R16",
+   "id": "R17",
    "cite": "Hochrainer 2022",
    "full": "Hochrainer-Stigler, S., Poledna, S., Knittel, N., Bachner, G., & Reiter, K. (2022). Modelling the indirect impacts of flood risks in Austria.",
    "year": "2022",
@@ -4202,7 +4277,20 @@ window.SITE_DATA = {
    "linkLabel": "Search"
   },
   {
-   "id": "R17",
+   "id": "R18",
+   "cite": "Hu (World Bank)",
+   "full": "Hu, Wang, Huo, Yang, Guan, Brenton, & Chemutai (n.d.). Assessing the economic impacts of a perfect storm of extreme weather, pandemic control and deglobalization: a methodological construct. World Bank. https://documents.worldbank.org/en/publication/documents-reports/documentdetail/744851623848784106",
+   "year": "",
+   "hazard": "Compound: flood + pandemic control + deglobalization / export restrictions",
+   "model": "Agent-based, ARIO-based compound-hazard impact model with cross-regional supplier substitution",
+   "scale": "Global (closed multi-regional economy)",
+   "family": "ARIO / dynamic IO",
+   "source": "Working paper / report",
+   "link": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/744851623848784106",
+   "linkLabel": "Report page"
+  },
+  {
+   "id": "R19",
    "cite": "Inoue & Todo 2019",
    "full": "Inoue, H., & Todo, Y. (2019). Propagation of negative shocks across nation-wide firm networks. PLoS ONE, 14(3), e0213648.",
    "year": "2019",
@@ -4215,7 +4303,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R18",
+   "id": "R20",
    "cite": "Ivars Chapter 1",
    "full": "Ivars, E. (n.d.). Chapter 1: Introduction (draft).",
    "year": "",
@@ -4228,7 +4316,7 @@ window.SITE_DATA = {
    "linkLabel": ""
   },
   {
-   "id": "R19",
+   "id": "R21",
    "cite": "Jenkins 2013",
    "full": "Jenkins, K. (2013). Indirect economic losses of drought under future projections of climate change: a case study for Spain. Natural Hazards, 69(3), 1967-1986.",
    "year": "2013",
@@ -4241,7 +4329,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R20",
+   "id": "R22",
    "cite": "Jiang 2023",
    "full": "Jiang, X., Lin, Y., & Yang, L. (2023). A simulation-based approach for assessing regional and industrial flood vulnerability using mixed-MRIO model: A case study of Hubei Province, China. Journal of Environmental Management, 339, 117845.",
    "year": "2023",
@@ -4254,7 +4342,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R21",
+   "id": "R23",
    "cite": "Jin 2020",
    "full": "Jin, X., Sumaila, U. R., & Yin, K. (2020). Direct and indirect loss evaluation of storm surge disaster based on static and dynamic input-output models. Sustainability, 12(18), 7347.",
    "year": "2020",
@@ -4267,7 +4355,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R22",
+   "id": "R24",
    "cite": "Jonkman 2008",
    "full": "Jonkman, S. N., et al. (2008). Integrated hydrodynamic and economic modelling of flood damage in the Netherlands. Ecological Economics.",
    "year": "2008",
@@ -4280,7 +4368,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R23",
+   "id": "R25",
    "cite": "Juhel 2024",
    "full": "Juhel, S., Delahais, A., & Viguie, V. (2024). Evaluating the robustness of the ARIO model for a local disaster: 2021 flooding in Germany. Environmental Research: Infrastructure and Sustainability, 4(4), 045003.",
    "year": "2024",
@@ -4293,7 +4381,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R24",
+   "id": "R26",
    "cite": "Juhel 2025",
    "full": "Juhel, S. (2025). Uncertainties in modelling the propagation of indirect climate change costs via supply chains. Doctoral thesis.",
    "year": "2025",
@@ -4306,7 +4394,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R25",
+   "id": "R27",
    "cite": "Kashiwagi 2021",
    "full": "Kashiwagi, Y., Todo, Y., & Matous, P. (2021). Propagation of economic shocks through global supply chains: Evidence from Hurricane Sandy. Review of International Economics, 29(5), 1186-1220.",
    "year": "2021",
@@ -4319,7 +4407,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R26",
+   "id": "R28",
    "cite": "Knittel 2024",
    "full": "Knittel, N., Tesselaar, M., Botzen, W. J. W., Bachner, G., & Tiggeloven, T. (2024). Who bears the indirect costs of flood risk? An economy-wide assessment of different insurance systems in Europe under climate change. Economic Systems Research, 36(1), 131-160.",
    "year": "2024",
@@ -4332,7 +4420,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R27",
+   "id": "R29",
    "cite": "Koks & Thissen 2016",
    "full": "Koks, E. E., & Thissen, M. (2016). A multiregional impact assessment model for disaster analysis. Economic Systems Research, 28(4), 429-449.",
    "year": "2016",
@@ -4345,7 +4433,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R28",
+   "id": "R30",
    "cite": "Koks 2015",
    "full": "Koks, E. E., Bockarjova, M., de Moel, H., & Aerts, J. C. J. H. (2015). Integrated direct and indirect flood risk modeling: Development and sensitivity analysis. Risk Analysis, 35(5), 882-900.",
    "year": "2015",
@@ -4358,7 +4446,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R29",
+   "id": "R31",
    "cite": "Koks 2019",
    "full": "Koks, E. E., Thissen, M., Alfieri, L., de Moel, H., Feyen, L., Jongman, B., & Aerts, J. C. J. H. (2019). The macroeconomic impacts of future river flooding in Europe. Environmental Research Letters, 14(8), 084042.",
    "year": "2019",
@@ -4371,7 +4459,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R30",
+   "id": "R32",
    "cite": "Koks, Carrera 2016",
    "full": "Koks, E. E., Carrera, L., Jonkeren, O., Aerts, J. C. J. H., Husby, T. G., Thissen, M., Standardi, G., & Mysiak, J. (2016). Regional disaster impact analysis: comparing input-output and computable general equilibrium models. Natural Hazards and Earth System Sciences, 16(8), 1911-1924.",
    "year": "2016",
@@ -4384,7 +4472,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R31",
+   "id": "R33",
    "cite": "Kunze 2021",
    "full": "Kunze, S. (2021). Unraveling the effects of tropical cyclones on economic sectors worldwide: Direct and indirect impacts. Environmental and Resource Economics, 78(4), 545-569.",
    "year": "2021",
@@ -4397,7 +4485,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R32",
+   "id": "R34",
    "cite": "Kuyer & Gottlieb 2025",
    "full": "Kuyer, J., & Gottlieb, I. (2025). Indirect climate risk in financial analysis.",
    "year": "2025",
@@ -4410,7 +4498,7 @@ window.SITE_DATA = {
    "linkLabel": "Search"
   },
   {
-   "id": "R33",
+   "id": "R35",
    "cite": "Lawrence 2020",
    "full": "Lawrence, J., Blackett, P., & Cradock-Henry, N. A. (2020). Cascading climate change impacts and implications. Climate Risk Management, 29, 100234.",
    "year": "2020",
@@ -4423,7 +4511,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R34",
+   "id": "R36",
    "cite": "Lenzen 2019",
    "full": "Lenzen, M., Malik, A., Kenway, S., Daniels, P., Lam, K. L., & Geschke, A. (2019). Economic damage and spillovers from a tropical cyclone. Natural Hazards and Earth System Sciences, 19(1), 137-151.",
    "year": "2019",
@@ -4436,7 +4524,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R35",
+   "id": "R37",
    "cite": "Li & Lenzen 2025",
    "full": "Lenzen, M., & Li, M. (2025). Climate change triggers supply-chain losses that substantially exceed direct damages. Research Square (preprint).",
    "year": "2025",
@@ -4449,7 +4537,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R36",
+   "id": "R38",
    "cite": "Li 2013",
    "full": "Li, J., Crawford-Brown, D., Syddall, M., & Guan, D. (2013). Modeling imbalanced economic recovery following a natural disaster using input-output analysis. Risk Analysis, 33(10), 1908-1923.",
    "year": "2013",
@@ -4462,7 +4550,20 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R37",
+   "id": "R39",
+   "cite": "Li 2025",
+   "full": "Li, J., Liu, M., Shan, Y., Yang, J., Fang, W., Ma, Z., & Bi, J. (2025). Mapping the water-economic cascading risks within a multilayer network of supply chains in China. Environmental Science & Technology, 59(16), 7960-7972.",
+   "year": "2025",
+   "hazard": "Sudden water scarcity (drought-type shock)",
+   "model": "Multilayer network cascade model on a Chinese MRIO table (31 provinces x 42 sectors, 1,302 nodes); threshold-based node failure with a water-related failure threshold; nine adaptation scenarios",
+   "scale": "National (provinces and sectors)",
+   "family": "Agent-based / network models",
+   "source": "Journal article",
+   "link": "https://doi.org/10.1021/acs.est.5c01545",
+   "linkLabel": "Abstract"
+  },
+  {
+   "id": "R40",
    "cite": "Liu 2019 (sea ice)",
    "full": "Liu, X., Yuan, S., Chen, Z., Song, L., Ma, Y., Wang, C., & Wu, J. (2019). Assessing the indirect economic losses of sea ice disasters: An adaptive regional input-output modeling approach. International Journal of Offshore and Polar Engineering, 29(4), 415-420.",
    "year": "2019",
@@ -4475,7 +4576,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R38",
+   "id": "R41",
    "cite": "Liu 2024",
    "full": "Liu, K., et al. (2024). Quantifying the direct and indirect impacts of urban waterlogging using input-output analysis. Journal of Environmental Management, 352, 120068.",
    "year": "2024",
@@ -4488,7 +4589,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R39",
+   "id": "R42",
    "cite": "Lyu 2023",
    "full": "Lyu, Y., Xiang, Y., & Wang, D. (2023). Evaluating indirect economic losses from flooding using input-output analysis: An application to China's Jiangxi Province. International Journal of Environmental Research and Public Health, 20(5), 4509.",
    "year": "2023",
@@ -4501,7 +4602,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R40",
+   "id": "R43",
    "cite": "Mendoza-Tinoco 2020",
    "full": "Mendoza-Tinoco, D., et al. (2020). Flood footprint assessment: A multiregional case of 2009 Central European floods. Risk Analysis, 40(8), 1612-1631.",
    "year": "2020",
@@ -4514,7 +4615,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R41",
+   "id": "R44",
    "cite": "Middelanis 2021",
    "full": "Middelanis, R., Willner, S. N., Otto, C., Kuhla, K., Quante, L., & Levermann, A. (2021). Wave-like global economic ripple response to Hurricane Sandy. Environmental Research Letters, 16(12), 124049.",
    "year": "2021",
@@ -4527,7 +4628,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R42",
+   "id": "R45",
    "cite": "Naqvi & Monasterolo 2021",
    "full": "Naqvi, A., & Monasterolo, I. (2021). Assessing the cascading impacts of natural disasters in a multi-layer behavioral network framework. Scientific Reports, 11(1), 20146.",
    "year": "2021",
@@ -4540,7 +4641,20 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R43",
+   "id": "R46",
+   "cite": "NGFS 2026",
+   "full": "NGFS (2026). Scenario analysis of the impacts of acute physical shocks. Network for Greening the Financial System. https://www.ngfs.net/system/files/2026-07/NGFS%20Presentation%20Scenario%20analysis%20of%20the%20impacts%20of%20acute%20physical%20shocks.pdf",
+   "year": "2026",
+   "hazard": "Acute hazards: heatwaves, droughts, floods, cyclones (stylised El Nino narrative, shocks 2025-2030)",
+   "model": "Short-term scenario analysis with NiGEM (semi-structural global macroeconomic model), calibrated from NGFS Phase IV",
+   "scale": "Global, with regional variance (euro area, India, UK, US, Brazil, Oceania)",
+   "family": "Econometric (observed shocks)",
+   "source": "Slide presentation (grey literature)",
+   "link": "https://www.ngfs.net/system/files/2026-07/NGFS%20Presentation%20Scenario%20analysis%20of%20the%20impacts%20of%20acute%20physical%20shocks.pdf",
+   "linkLabel": "Slides (PDF)"
+  },
+  {
+   "id": "R47",
    "cite": "Niggli 2022",
    "full": "Niggli, L., Huggel, C., Muccione, V., Neukom, R., & Salzmann, N. (2022). Towards improved understanding of cascading and interconnected risks from concurrent weather extremes: Analysis of historical heat and drought extreme events. PLOS Climate, 1(8), e0000057.",
    "year": "2022",
@@ -4553,7 +4667,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R44",
+   "id": "R48",
    "cite": "Oosterhaven & Tobben 2017",
    "full": "Oosterhaven, J., & Tobben, J. (2017). Wider economic impacts of heavy flooding in Germany: a non-linear programming approach. Spatial Economic Analysis, 12(4), 404-428.",
    "year": "2017",
@@ -4566,7 +4680,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R45",
+   "id": "R49",
    "cite": "Otto 2017",
    "full": "Otto, C., Willner, S. N., Wenz, L., Frieler, K., & Levermann, A. (2017). Modeling loss-propagation in the global supply network: The dynamic agent-based model acclimate. Journal of Economic Dynamics and Control, 83, 232-269.",
    "year": "2017",
@@ -4579,7 +4693,20 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R46",
+   "id": "R50",
+   "cite": "Papadopoulos 2026",
+   "full": "Papadopoulos, G., Ojea Ferreiro, J., & Panzica, R. (2026). Climate stress test of the global supply chain network: the case of river floods. Bank of Canada Staff Working Paper 2026-30. https://www.bankofcanada.ca/2026/09/staff-working-paper-2026-30/",
+   "year": "2026",
+   "hazard": "River floods",
+   "model": "Data-driven agent-based network model on real firm-level customer-supplier links (FactSet) plus flood hazard maps; transmission and amplification beyond aggregated IO/CGE",
+   "scale": "Global (firm level)",
+   "family": "Agent-based / network models",
+   "source": "Working paper",
+   "link": "https://www.bankofcanada.ca/2026/09/staff-working-paper-2026-30/",
+   "linkLabel": "Working paper"
+  },
+  {
+   "id": "R51",
    "cite": "Parent 2023",
    "full": "Parent, O., vom Hofe, R., Oh, S., Ervin, P., Khalid, M. A., & Yeghiazarian, L. (2023). Estimating the socioeconomic impacts of flooding on regional economies with a computable general equilibrium model. Water Resources Research, 59(9).",
    "year": "2023",
@@ -4592,7 +4719,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R47",
+   "id": "R52",
    "cite": "ReSURE2 toolkit (Tao 2025)",
    "full": "Tao, S., et al. (2025). Toolkit for coastal cities climate resilience systems for urban renewal and regreening (ReSURE2).",
    "year": "2025",
@@ -4605,7 +4732,7 @@ window.SITE_DATA = {
    "linkLabel": ""
   },
   {
-   "id": "R48",
+   "id": "R53",
    "cite": "Scawthorn 2006 (HAZUS-MH)",
    "full": "Scawthorn, C., et al. (2006). HAZUS-MH flood loss estimation methodology. I: Overview and flood hazard characterization.",
    "year": "2006",
@@ -4618,7 +4745,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R49",
+   "id": "R54",
    "cite": "Schulte in den Baeumen 2015",
    "full": "Schulte in den Baeumen, H., Toebben, J., & Lenzen, M. (2015). Labour forced impacts and production losses due to the 2013 flood in Germany. Journal of Hydrology, 527, 142-150.",
    "year": "2015",
@@ -4631,7 +4758,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R50",
+   "id": "R55",
    "cite": "Sieg 2019",
    "full": "Sieg, T., et al. (2019). Integrated assessment of short-term direct and indirect economic flood impacts including uncertainty quantification. PLOS ONE, 14(4), e0212932.",
    "year": "2019",
@@ -4644,7 +4771,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R51",
+   "id": "R56",
    "cite": "Sun 2024",
    "full": "Sun, Y., et al. (2024). Global supply chains amplify economic costs of future extreme heat risk. Nature, 627(8005), 797-804.",
    "year": "2024",
@@ -4657,7 +4784,20 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R52",
+   "id": "R57",
+   "cite": "Szewczyk 2020",
+   "full": "Szewczyk, W., Feyen, L., Ciscar, J.-C., Matei, N. A., Mulholland, E., & Soria, A. (2020). Economic analysis of selected climate impacts. JRC PESETA IV project, Task 14. EUR 30199 EN, Publications Office of the European Union. https://publications.jrc.ec.europa.eu/repository/handle/JRC120452",
+   "year": "2020",
+   "hazard": "Seven impact categories: river floods, coastal floods, agriculture, energy, droughts, windstorms, temperature mortality",
+   "model": "General equilibrium model in a comparative static context; shocks enter as production capacity, labour and land changes",
+   "scale": "Europe (EU regions); global spillovers in annex",
+   "family": "CGE",
+   "source": "Technical report",
+   "link": "https://publications.jrc.ec.europa.eu/repository/handle/JRC120452",
+   "linkLabel": "Report page"
+  },
+  {
+   "id": "R58",
    "cite": "Taguchi 2022",
    "full": "Taguchi, R., Tanoue, M., Yamazaki, D., & Hirabayashi, Y. (2022). Global-scale assessment of economic losses caused by flood-related business interruption. Water, 14(6), 967.",
    "year": "2022",
@@ -4670,7 +4810,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R53",
+   "id": "R59",
    "cite": "Tan 2019",
    "full": "Tan, L., Wu, X., Xu, Z., & Li, L. (2019). Comprehensive economic loss assessment of disaster based on CGE model and IO model: A case study on Beijing '7.21 Rainstorm'. International Journal of Disaster Risk Reduction, 39, 101246.",
    "year": "2019",
@@ -4683,7 +4823,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R54",
+   "id": "R60",
    "cite": "Tanoue 2020",
    "full": "Tanoue, M., Taguchi, R., Nakata, S., Watanabe, S., Fujimori, S., & Hirabayashi, Y. (2020). Estimation of direct and indirect economic losses caused by a flood with long-lasting inundation: Application to the 2011 Thailand flood. Water Resources Research, 56(5).",
    "year": "2020",
@@ -4696,7 +4836,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R55",
+   "id": "R61",
    "cite": "Thieken 2008",
    "full": "Thieken, A. H., et al. (2008). Methods for the evaluation of direct and indirect flood losses. 4th International Symposium on Flood Defence.",
    "year": "2008",
@@ -4709,7 +4849,7 @@ window.SITE_DATA = {
    "linkLabel": "Full text (PDF)"
   },
   {
-   "id": "R56",
+   "id": "R62",
    "cite": "Van Marle 2026",
    "full": "Van Marle, M., Meijer, L., Van den Brink, P., & Leentvaar, E. (2026). Klimaatdreigingen, bijbehorende cascade-effecten en gevolgen voor crisisrespons. Deltares, TNO, NIPV.",
    "year": "2026",
@@ -4722,7 +4862,7 @@ window.SITE_DATA = {
    "linkLabel": "Search"
   },
   {
-   "id": "R57",
+   "id": "R63",
    "cite": "Verschuur 2020",
    "full": "Verschuur, J., Koks, E. E., & Hall, J. W. (2020). Port disruptions due to natural disasters: Insights into port and logistics resilience. Transportation Research Part D, 85, 102393.",
    "year": "2020",
@@ -4735,7 +4875,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R58",
+   "id": "R64",
    "cite": "Verschuur 2022 (criticality)",
    "full": "Verschuur, J., Koks, E., & Hall, J. (2022). Ports' criticality in international trade and global supply-chains. Nature Communications, 13(1).",
    "year": "2022",
@@ -4748,7 +4888,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R59",
+   "id": "R65",
    "cite": "Verschuur 2022 (framework)",
    "full": "Verschuur, J., Pant, R., Koks, E., & Hall, J. (2022). A systemic risk framework to improve the resilience of port and supply-chain networks to natural hazards. Maritime Economics & Logistics, 24(3), 489-506.",
    "year": "2022",
@@ -4761,7 +4901,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R60",
+   "id": "R66",
    "cite": "Verschuur 2023 (multi-hazard)",
    "full": "Verschuur, J., Koks, E. E., Li, S., & Hall, J. W. (2023). Multi-hazard risk to global port infrastructure and resulting trade and logistics losses. Communications Earth & Environment, 4(1).",
    "year": "2023",
@@ -4774,7 +4914,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R61",
+   "id": "R67",
    "cite": "Verschuur 2023 (Nat Clim)",
    "full": "Verschuur, J., Koks, E. E., & Hall, J. W. (2023). Systemic risks from climate-related disruptions at ports. Nature Climate Change, 13(8), 804-806.",
    "year": "2023",
@@ -4787,7 +4927,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R62",
+   "id": "R68",
    "cite": "Vismara 2026",
    "full": "Vismara, A., Fahr, S., & Senner, R. (2026). Climate input-output amplification: Assessing the impact of physical risks on global supply chains. Ecological Economics, 248, 109054.",
    "year": "2026",
@@ -4800,7 +4940,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R63",
+   "id": "R69",
    "cite": "Wang 2025",
    "full": "Wang, B.-W., et al. (2025). Quantifying indirect economic losses from extreme events to inform global and local adaptation strategies. Advances in Climate Change Research, 16(4), 674-687.",
    "year": "2025",
@@ -4813,7 +4953,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R64",
+   "id": "R70",
    "cite": "Willner 2018",
    "full": "Willner, S. N., Otto, C., & Levermann, A. (2018). Global economic response to river floods. Nature Climate Change, 8(7), 594-598.",
    "year": "2018",
@@ -4826,7 +4966,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R65",
+   "id": "R71",
    "cite": "Yang 2023",
    "full": "Yang, L., Wang, M., Jiang, X., & Tatano, H. (2023). Assessing the regional economic ripple effect of flood disasters based on a spatial computable general equilibrium model considering traffic disruptions. International Journal of Disaster Risk Science, 14(3), 488-505.",
    "year": "2023",
@@ -4839,7 +4979,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R66",
+   "id": "R72",
    "cite": "Yang 2025",
    "full": "Yang, J., & Jung, K. (2025). Economic impact of flood damage based on inter-regional input-output analysis: a case of local rivers in the Nakdong River basin. Environmental Research Communications, 7(4), 041008.",
    "year": "2025",
@@ -4852,7 +4992,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R67",
+   "id": "R73",
    "cite": "Zeng 2019",
    "full": "Zeng, Z., Guan, D., Steenge, A., Xia, Y., & Mendoza-Tinoco, D. (2019). Flood footprint assessment: a new approach for flood-induced indirect economic impact measurement and post-flood recovery. Journal of Hydrology, 579, 124204.",
    "year": "2019",
@@ -4865,7 +5005,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R68",
+   "id": "R74",
    "cite": "Zhang 2021",
    "full": "Zhang, H., Liu, C., & Wang, C. (2021). Extreme climate events and economic impacts in China: A CGE analysis with a new damage function in IAM. Technological Forecasting and Social Change, 169, 120765.",
    "year": "2021",
@@ -4878,7 +5018,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R69",
+   "id": "R75",
    "cite": "Zhou 2023",
    "full": "Zhou, F., Endendijk, T., & Botzen, W. J. W. (2023). A review of the financial sector impacts of risks associated with climate change. Annual Review of Resource Economics, 15(1), 233-256.",
    "year": "2023",
@@ -4891,7 +5031,7 @@ window.SITE_DATA = {
    "linkLabel": "Abstract"
   },
   {
-   "id": "R70",
+   "id": "R76",
    "cite": "Zhuang 2024",
    "full": "Zhuang, L., et al. (2024). Investigating the role of refining urban flood direct loss in enhancing the accuracy of indirect economic loss assessment. International Journal of Disaster Risk Reduction, 102, 104285.",
    "year": "2024",
@@ -4901,19 +5041,6 @@ window.SITE_DATA = {
    "family": "ARIO / dynamic IO",
    "source": "Journal article",
    "link": "https://doi.org/10.1016/j.ijdrr.2024.104285",
-   "linkLabel": "Abstract"
-  },
-  {
-   "id": "R71",
-   "cite": "Li 2025",
-   "full": "Li, J., Liu, M., Shan, Y., Yang, J., Fang, W., Ma, Z., & Bi, J. (2025). Mapping the water-economic cascading risks within a multilayer network of supply chains in China. Environmental Science & Technology, 59(16), 7960-7972.",
-   "year": "2025",
-   "hazard": "Sudden water scarcity (drought-type shock)",
-   "model": "Multilayer network cascade model on a Chinese MRIO table (31 provinces x 42 sectors, 1,302 nodes); threshold-based node failure with a water-related failure threshold; nine adaptation scenarios",
-   "scale": "National (provinces and sectors)",
-   "family": "Agent-based / network models",
-   "source": "Journal article",
-   "link": "https://doi.org/10.1021/acs.est.5c01545",
    "linkLabel": "Abstract"
   }
  ],
