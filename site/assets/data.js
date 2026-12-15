@@ -4071,15 +4071,15 @@ window.SITE_DATA = {
   {
    "id": "R02",
    "cite": "Bachner 2022",
-   "full": "Bachner, G., Knittel, N., Poledna, S., Hochrainer-Stigler, S., Reiter, K., & Pflug, G. (2022). Revealing the indirect risks of flood events: A multi-model assessment for Austria.",
+   "full": "Bachner, G., Knittel, N., Poledna, S., Hochrainer-Stigler, S., Reiter, K., & Pflug, G. (2022). Revealing the indirect risks of flood events: A multi-model assessment for Austria. https://pure.iiasa.ac.at/id/eprint/18185/",
    "year": "2022",
    "hazard": "Floods (Austria)",
    "model": "IO + CGE (WEGDYN-AT/COIN) + agent-based model, three-model comparison",
    "scale": "National (Austria)",
    "family": "Model comparisons / uncertainty",
    "source": "Working paper / report",
-   "link": "https://scholar.google.com/scholar?q=Bachner%2C%20G.%2C%20Knittel%2C%20N.%2C%20Poledna%2C%20S.%2C%20Hochrainer-Stigler%2C%20S.%2C%20Reiter%2C%20K.%2C%20%26%20Pflug%2C%20G.%20%282022%29.%20Revealing%20the%20indirect%20risks%20of%20flood%20events%3A%20A%20multi-model%20assessment%20for%20Austria.",
-   "linkLabel": "Search"
+   "link": "https://pure.iiasa.ac.at/id/eprint/18185/",
+   "linkLabel": "Report page"
   },
   {
    "id": "R03",
@@ -4253,15 +4253,15 @@ window.SITE_DATA = {
   {
    "id": "R16",
    "cite": "HAZUS (FEMA 2025)",
-   "full": "[Authors missing] (2025). Hazus Flood Model Technical Manual. FEMA.",
+   "full": "[Authors missing] (2025). Hazus Flood Model Technical Manual. FEMA. https://msc.fema.gov/portal/resources/hazus",
    "year": "2025",
    "hazard": "Riverine + coastal flood",
    "model": "Depth-damage direct modules + IO-based indirect economic loss module (business interruption)",
    "scale": "National (US), census-block resolution",
    "family": "Depth-damage / catastrophe models",
    "source": "Technical manual",
-   "link": "https://scholar.google.com/scholar?q=%20%282025%29.%20Hazus%20Flood%20Model%20Technical%20Manual.%20FEMA.",
-   "linkLabel": "Search"
+   "link": "https://msc.fema.gov/portal/resources/hazus",
+   "linkLabel": "Hazus page"
   },
   {
    "id": "R17",
